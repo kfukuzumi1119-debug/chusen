@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:iy-hibiki21-2612-end@chusen.hibitool.com
+DTSTAMP:20261209T122929Z
+DTSTART;TZID=Asia/Tokyo:20261213T105900
+DTEND;TZID=Asia/Tokyo:20261213T115900
+SUMMARY:【抽選締切】イトーヨーカドーネット通販 響21年・山崎18年・白州18年
+DESCRIPTION:応募ページ: https://iyec.itoyokado.co.jp/shop/pages/apply_RLlottery.aspx
+URL:https://iyec.itoyokado.co.jp/shop/pages/apply_RLlottery.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iy-hibiki21-2612-ann@chusen.hibitool.com
+DTSTAMP:20261209T122929Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:【当選発表】イトーヨーカドーネット通販 響21年・山崎18年・白州18年
+DESCRIPTION:中、当選者にだけメール 購入: 当選メールの案内に従って注文
+URL:https://iyec.itoyokado.co.jp/shop/pages/apply_RLlottery.aspx
+END:VEVENT
+END:VCALENDAR

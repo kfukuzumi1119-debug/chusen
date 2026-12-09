@@ -1,0 +1,147 @@
+:root{--ink:#1d2a4a;--ink2:#4a5675;--bg:#f6f3ec;--paper:#fff;--line:#e3ddd0;--gold:#c99a2e;--gold2:#f3e2b3;--red:#d2412f;--org:#e78a1e;--grn:#2f8f5b;--blue:#2f63c4;
+--pokeca:#e0a400;--whisky:#9a5a2a;--game:#3a63c9;--limited:#b0407a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"BIZ UDPGothic",system-ui,sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--blue)}
+.in{max-width:880px;margin:0 auto;padding:0 16px}
+[hidden]{display:none!important}
+.hide{display:none!important}
+
+/* ヘッダー */
+.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 0 var(--gold)}
+.top .in{display:flex;align-items:center;gap:14px;min-height:56px;flex-wrap:wrap}
+.logo{font-family:"Mochiy Pop One",sans-serif;font-size:22px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px;letter-spacing:.04em}
+.ball{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6d6 0 18%,var(--gold) 45%,#8a6410 100%);box-shadow:0 0 0 2px #fff3}
+.gnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.gnav a{color:#fff;text-decoration:none;font-size:14px;padding:6px 10px;border-radius:999px}
+.gnav a:hover{background:#ffffff1f}
+.gnav .bell{background:var(--gold);color:var(--ink);font-weight:700}
+@media (max-width:560px){.top .in{padding-top:6px;padding-bottom:6px;gap:4px}.gnav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.gnav a{white-space:nowrap;font-size:13px;padding:4px 9px}}
+
+main.in{padding-top:18px;padding-bottom:40px}
+h1{font-size:24px;line-height:1.4;margin:6px 0 10px}
+.crumbs{font-size:13px;color:var(--ink2)}
+.crumbs a{color:var(--ink2)}
+.lead{margin:0 0 14px}
+.upd{display:inline-block;margin-left:6px;font-size:13px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 10px}
+
+/* トップ */
+.hero{background:var(--ink);color:#fff;border-radius:16px;padding:22px 20px;margin-bottom:16px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-30px;top:-30px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6d6 0 12%,var(--gold) 45%,#8a6410 100%);opacity:.85}
+.hero h1{font-family:"Mochiy Pop One",sans-serif;font-size:32px;margin:0 0 8px;position:relative;z-index:1;letter-spacing:.05em}
+.hero h1 small{display:block;font-family:"BIZ UDPGothic",sans-serif;font-size:15px;font-weight:700;letter-spacing:0;color:var(--gold2)}
+.hero p{margin:0;position:relative;z-index:1;max-width:36em}
+.hero .upd{color:var(--ink)}
+.gcards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
+@media (max-width:640px){.gcards{grid-template-columns:repeat(2,1fr)}}
+.gcard{display:flex;flex-direction:column;gap:2px;background:var(--paper);border:2px solid var(--line);border-top:8px solid var(--c);border-radius:12px;padding:12px;text-decoration:none;color:var(--ink)}
+.gcard:hover{border-color:var(--c)}
+.gc-pokeca{--c:var(--pokeca)}.gc-whisky{--c:var(--whisky)}.gc-game{--c:var(--game)}.gc-limited{--c:var(--limited)}
+.gn{font-weight:700;font-size:17px}
+.gc b{font-size:26px;font-family:"Mochiy Pop One",sans-serif;color:var(--c)}
+.gs{font-size:12px;color:var(--ink2)}
+
+/* 見出し帯 */
+.sec{margin:22px 0}
+.band{font-size:18px;margin:0 0 10px;padding:6px 12px;background:var(--ink);color:#fff;border-radius:8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.band small{font-size:12px;font-weight:400;opacity:.8}
+.band-soon{background:var(--blue)}
+.band-closed{background:#8a8f9c}
+.band-mine{background:var(--grn)}
+.empty{background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:14px}
+
+/* しぼり込み */
+.filters{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;position:sticky;top:58px;z-index:3}
+@media (max-width:560px){.filters{top:76px}}
+.f-lbl{margin:0 6px 0 0;font-size:13px;font-weight:700}
+.chip{font:inherit;font-size:13px;border:1.5px solid var(--ink2);background:#fff;color:var(--ink);border-radius:999px;padding:3px 11px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.f-count{margin:0;width:100%;font-size:13px;color:var(--ink2)}
+.f-count:empty{display:none}
+
+/* 抽選カード */
+.list{display:grid;gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--c,var(--ink));border-radius:12px;padding:14px 14px 10px}
+.card[data-g=pokeca]{--c:var(--pokeca)}.card[data-g=whisky]{--c:var(--whisky)}.card[data-g=game]{--c:var(--game)}.card[data-g=limited]{--c:var(--limited)}
+.card[data-st=closed]{opacity:.62}
+.c-top{margin:0;display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px}
+.g{color:#fff;background:var(--c);border-radius:4px;padding:0 7px;font-weight:700}
+.g-pokeca{--c:var(--pokeca)}.g-whisky{--c:var(--whisky)}.g-game{--c:var(--game)}.g-limited{--c:var(--limited)}
+.store{font-weight:700}
+.how{margin-left:auto;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:0 8px;color:var(--ink2)}
+.how-store{border-color:var(--org);color:var(--org)}
+.c-title{font-size:18px;line-height:1.45;margin:6px 0 4px}
+.c-title a{color:var(--ink);text-decoration:none}
+.c-title a:hover{text-decoration:underline}
+.c-when{margin:0 0 6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.left{font-weight:700;border-radius:6px;padding:1px 8px;font-size:14px}
+.left:empty{display:none}
+.l-hot{background:var(--red);color:#fff}.l-warm{background:#fde7d4;color:#a3470e}.l-open{background:#e3f1e8;color:var(--grn)}.l-soon{background:#e2eafb;color:var(--blue)}.l-closed{background:#eee;color:#666}
+.per{font-size:14px;color:var(--ink2)}
+.items{list-style:none;margin:0;padding:0;border-top:1px dashed var(--line)}
+.items li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.items b{white-space:nowrap}
+.inote{font-size:13px;color:var(--ink2);margin:4px 0 0}
+.tags{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+.t{font-size:12px;border-radius:4px;padding:0 7px;background:#eef0f5;color:var(--ink2)}
+.t-history,.t-card,.t-sms{background:#fdecea;color:#a5281b}
+.t-member,.t-mail{background:#e3f1e8;color:#23704a}
+.t-app,.t-follow,.t-pickup{background:#fff3d6;color:#8a5a00}
+.cond{margin-top:8px;font-size:14px}
+.cond summary{cursor:pointer;font-weight:700;color:var(--blue)}
+.cond ul{margin:6px 0;padding-left:1.2em}
+.cond dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.cond dt{font-weight:700}.cond dd{margin:0}
+.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.go{flex:1;min-width:180px;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:10px}
+.go:hover{background:#2d3d66}
+.mark{font:inherit;font-weight:700;border:2px solid var(--grn);color:var(--grn);background:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+.mark.done{background:var(--grn);color:#fff}
+.cals{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:13px}
+.src{margin:6px 0 0;font-size:12px;color:var(--ink2)}
+.banner{border-radius:10px;padding:8px 12px;font-weight:700}
+.banner.closed{background:#eee}.banner.soon{background:#e2eafb}
+
+/* 応募した抽選 */
+.mrow{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--grn);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.mrow p{margin:0}
+.mt{font-weight:700}
+.mt a{color:var(--ink)}
+.ma{font-size:14px}
+.mb{display:inline-block;background:var(--grn);color:#fff;border-radius:4px;padding:0 6px;margin-right:6px;font-size:12px;font-weight:700}
+.mbuy,.mx{font-size:13px;color:var(--ink2)}
+.unmark{font:inherit;font-size:12px;background:none;border:0;color:var(--ink2);text-decoration:underline;cursor:pointer}
+.hint{font-size:12px;color:var(--ink2)}
+
+/* 読み物 */
+.read{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px 18px 12px;margin:22px 0}
+.read h2{font-size:19px;border-bottom:3px solid var(--gold);padding-bottom:2px}
+.read h3{font-size:16px;margin:14px 0 2px}
+.read p{margin:4px 0 8px}
+.faq dt{font-weight:700;margin-top:10px}
+.faq dt:before{content:"Q. ";color:var(--gold)}
+.faq dd{margin:2px 0 0 1.4em}
+.tolink{text-align:right;font-weight:700}
+
+/* 通知 */
+.pbox{background:var(--paper);border:2px solid var(--gold);border-radius:12px;padding:6px 18px 14px}
+.pbox h2{font-size:19px}
+.plbl{font-weight:700;margin:12px 0 4px;font-size:14px}
+.prow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.ck{background:#f6f3ec;border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer}
+#pushWords{font:inherit;width:100%;max-width:420px;padding:8px 10px;border:1.5px solid var(--ink2);border-radius:8px}
+select{font:inherit;padding:4px 6px}
+.pnote{font-size:12px;color:var(--ink2);margin:0}
+.pbtn{font:inherit;font-weight:700;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer}
+.pbtn.main{background:var(--ink);color:#fff}
+.pmsg{min-height:1.5em;color:var(--grn);font-weight:700}
+.pios{font-size:13px;background:#fff3d6;border-radius:8px;padding:8px 10px}
+
+/* フッター */
+.foot{background:var(--ink);color:#dfe3ee;font-size:13px;padding:18px 0 26px}
+.foot a{color:#fff;margin-right:4px}
+.policy{border-left:4px solid var(--gold);padding-left:10px}
+.items li.more{display:block;border-bottom:0}
+.items li.more summary{cursor:pointer;color:var(--blue);font-size:13px}
+.items li.more .items{border-top:0}

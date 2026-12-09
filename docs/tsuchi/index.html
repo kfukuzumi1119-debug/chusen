@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-3965836277553422">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3965836277553422" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新しい抽選の通知を受け取る｜抽選ナビ</title>
+<meta name="description" content="ポケカ・ウイスキー・ゲーム機・限定品の新しい抽選販売が出たら、ブラウザの通知でお知らせします。ジャンルや「山崎」「30th」などの言葉で選べます。">
+<link rel="canonical" href="https://chusen.hibitool.com/tsuchi/">
+<meta name="theme-color" content="#1d2a4a">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="manifest" href="../manifest.json">
+<meta property="og:type" content="website"><meta property="og:title" content="新しい抽選の通知を受け取る｜抽選ナビ"><meta property="og:description" content="ポケカ・ウイスキー・ゲーム機・限定品の新しい抽選販売が出たら、ブラウザの通知でお知らせします。ジャンルや「山崎」「30th」などの言葉で選べます。"><meta property="og:url" content="https://chusen.hibitool.com/tsuchi/"><meta property="og:image" content="https://chusen.hibitool.com/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="logo" href=".././"><span class="ball" aria-hidden="true"></span>抽選ナビ</a>
+  <nav class="gnav"><a href="../pokeca/">ポケカ</a><a href="../whisky/">ウイスキー</a><a href="../game/">ゲーム機・ホビー</a><a href="../limited/">限定品</a><a class="bell" href="../tsuchi/">通知</a></nav>
+</div></header>
+<main class="in">
+<nav class="crumbs"><a href=".././">抽選ナビ</a> › 通知</nav>
+<h1>新しい抽選の通知</h1>
+<p class="lead">新しい抽選が載った朝に、ブラウザの通知でお知らせします。受け取りたいジャンルか、気になる言葉を登録してください。</p>
+<section class="pbox" id="pushBox"><h2>受け取る抽選</h2>
+<p class="plbl">ジャンル（そのジャンルの新しい抽選を全部）</p><div class="prow"><label class="ck"><input type="checkbox" name="pg" value="pokeca"> ポケカ</label><label class="ck"><input type="checkbox" name="pg" value="whisky"> ウイスキー</label><label class="ck"><input type="checkbox" name="pg" value="game"> ゲーム機・ホビー</label><label class="ck"><input type="checkbox" name="pg" value="limited"> 限定品</label></div>
+<p class="plbl">気になる言葉（ジャンルに関係なく、商品名・お店に含まれていたら）</p>
+<div class="prow"><input type="text" id="pushWords" placeholder="例：山崎、30th、Switch" maxlength="120"></div>
+<p class="pnote">読点（、）かスペースで区切って5つまで。</p>
+<div class="prow"><label>知らせる時刻 <select id="pushTime"><option value="450">7:30</option><option value="480" selected>8:00</option><option value="540">9:00</option><option value="720">12:00</option><option value="1080">18:00</option><option value="1260">21:00</option></select></label></div>
+<p id="pushState"></p>
+<div class="prow"><button class="pbtn main" id="pushOn" type="button">通知をオンにする</button><button class="pbtn" id="pushTest" type="button">テスト通知</button><button class="pbtn" id="pushOff" type="button">オフにする</button></div>
+<p class="pmsg" id="pushMsg"></p>
+<div class="pios hide" id="pushIos"><b>iPhone・iPad の場合</b>：Safari の共有ボタン（□に↑）→「ホーム画面に追加」で追加し、ホーム画面のアイコンから開くと通知をオンにできます（iOS 16.4 以降）。</div>
+</section>
+<section class="read"><h2>通知について</h2><p>通知は1日1回、選んだ時刻に届きます。その朝に新しく載った抽選のうち、選んだジャンルか言葉に合うものがあるときだけ送ります。送るのは抽選の名前・お店・締切だけで、登録した言葉は通知を選ぶためだけに使います。</p></section>
+<script>
+window.PUSH_SW = "../sw.js";
+var PUSH_APP = "chusen";
+var GN = {"pokeca": "ポケカ", "whisky": "ウイスキー", "game": "ゲーム機・ホビー", "limited": "限定品"};
+function pushGenres() { return Array.prototype.slice.call(document.querySelectorAll('input[name=pg]:checked')).map(function (x) { return x.value; }); }
+function pushWords() { return document.getElementById("pushWords").value.split(/[、,，\s　]+/).map(function (s) { return s.trim(); }).filter(Boolean).slice(0, 5); }
+function pushPayload() { var m = +document.getElementById("pushTime").value; return { minute: m, settings: { genres: pushGenres(), words: pushWords() } }; }
+function pushDesc() {
+  var m = +document.getElementById("pushTime").value, g = pushGenres().map(function (x) { return GN[x]; }), w = pushWords(), what = [];
+  if (g.length) what.push(g.join("・") + "の新しい抽選");
+  if (w.length) what.push("「" + w.join("」「") + "」を含む抽選");
+  return "毎日 " + Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0") + " に、" + (what.join("と") || "（ジャンルか言葉を選んでください）") + "が新しく載ったときだけお知らせします。";
+}
+function pushReady() { return (pushGenres().length || pushWords().length) ? "" : "ジャンルか気になる言葉を、ひとつ以上選んでください。"; }
+(function () {
+  var KEY = "chusen-push-settings";
+  try { var s = JSON.parse(localStorage.getItem(KEY) || "{}");
+    (s.genres || []).forEach(function (g) { var el = document.querySelector('input[name=pg][value="' + g + '"]'); if (el) el.checked = true; });
+    if (s.words) document.getElementById("pushWords").value = s.words.join("、");
+    if (s.minute) document.getElementById("pushTime").value = String(s.minute);
+  } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify({ genres: pushGenres(), words: pushWords(), minute: +document.getElementById("pushTime").value })); } catch (e) {} if (window.pushSync) pushSync(); }
+  document.getElementById("pushBox").addEventListener("change", save);
+  document.getElementById("pushWords").addEventListener("input", save);
+})();
+</script>
+<script src="../push-client.js"></script>
+</main>
+<footer class="foot"><div class="in">
+  <p class="policy">抽選ナビは、<b>定価で買いたい人</b>のための抽選情報まとめです。各店の公式ページで確かめた抽選だけを載せ、転売相場や買取価格は扱いません。応募の前に必ず公式ページで最新の条件を確かめてください。</p>
+  <p><a href="../about/">抽選ナビについて</a>　<a href="../tsuchi/">通知の設定</a>　<a href="https://hibitool.com/contact.html">お問い合わせ</a>　<a href="https://hibitool.com/privacy.html">プライバシーポリシー</a>　<a href="https://hibitool.com/">ひびツール</a></p>
+</div></footer>
+<script src="../app.js" defer></script>
+</body>
+</html>

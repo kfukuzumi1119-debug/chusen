@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chusen.hibitool.com/sitemap.xml

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:famima-yamazaki-hakushu-2026-end@chusen.hibitool.com
+DTSTAMP:20261209T122929Z
+DTSTART;TZID=Asia/Tokyo:20261214T225900
+DTEND;TZID=Asia/Tokyo:20261214T235900
+SUMMARY:【抽選締切】ファミマオンライン 山崎・白州 Story of the Distillery 2026 EDITION
+DESCRIPTION:応募ページ: https://famima-online.family.co.jp/search?contentsCode=2612sun
+URL:https://famima-online.family.co.jp/search?contentsCode=2612sun
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:famima-yamazaki-hakushu-2026-ann@chusen.hibitool.com
+DTSTAMP:20261209T122929Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:【当選発表】ファミマオンライン 山崎・白州 Story of the Distillery 2026 EDITION
+DESCRIPTION:に抽選、結果はメール 購入: 申込時に仮決済、当選で確定・落選でキャンセル
+URL:https://famima-online.family.co.jp/search?contentsCode=2612sun
+END:VEVENT
+END:VCALENDAR
