@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:greenbeans-whisky-2612-end@chusen.hibitool.com
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Asia/Tokyo:20261230T225900
+DTEND;TZID=Asia/Tokyo:20261230T235900
+SUMMARY:【抽選締切】グリーンビーンズ（イオン）山崎・白州・響JH 抽選販売
+DESCRIPTION:応募ページ: https://service.greenbeans.com/media/feature/whiskycp_2612/
+URL:https://service.greenbeans.com/media/feature/whiskycp_2612/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:greenbeans-whisky-2612-ann@chusen.hibitool.com
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:【当選発表】グリーンビーンズ（イオン）山崎・白州・響JH 抽選販売
+DESCRIPTION:予定、当選者にだけメール 購入: 購入 2/1〜2/4、受け取り 2/8〜2/9（期限内に買わないと無効）
+URL:https://service.greenbeans.com/media/feature/whiskycp_2612/
+END:VEVENT
+END:VCALENDAR
