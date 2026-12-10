@@ -84,7 +84,7 @@ def ics(l):
     def esc(s): return s.replace('\\', '\\\\').replace(',', '\\,').replace(';', '\\;').replace('\n', '\\n')
     ev = []
     e = pt(l.get('end'), True)
-    stamp = dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    stamp = l.get('checked', '2026-12-09').replace('-', '') + 'T000000Z'  # 確認日（ビルドのたびに変わらないように）
     if e:
         ev.append(['BEGIN:VEVENT', f'UID:{l["id"]}-end@chusen.hibitool.com', f'DTSTAMP:{stamp}',
                    f'DTSTART;TZID=Asia/Tokyo:{(e - dt.timedelta(hours=1)).strftime("%Y%m%dT%H%M00")}',
