@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:30",
+ "updated": "2026-12-10T10:00",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -316,6 +316,38 @@
    ],
    "url": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
    "src": "公式ページと報道",
+   "checked": "2026-12-10",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "rakutenbooks-30th-cardset-2612",
+   "genre": "pokeca",
+   "title": "楽天ブックス ポケカ 30th CELEBRATION カードセット9種",
+   "store": "楽天ブックス",
+   "items": [
+    [
+     "MEGA 30th CELEBRATION カードセット 9種セット",
+     "10,800円（送料無料）"
+    ]
+   ],
+   "itemsNote": "1人1個まで。抽選対象が複数ある場合は各商品ページでエントリーでき、当選はいずれか1商品のみ。12月下旬発送。",
+   "how": "web",
+   "start": "2026-12-11T10:00",
+   "end": "2026-12-14T09:59",
+   "announce": "",
+   "announceNote": "販売開始（12/25）までにメールで当落を連絡",
+   "buy": "12/25 10:00〜12/29 23:59（クレジットカードのみ・宅配かポスト投函）",
+   "cond": [
+    "member"
+   ],
+   "condText": [
+    "楽天会員（住所登録が必要。登録住所にしか届けられない）",
+    "1世帯1名まで・個人のみ",
+    "この商品を過去に楽天ブックスで買っていると無効",
+    "エントリー後の取り消し不可"
+   ],
+   "url": "https://books.rakuten.co.jp/rb/18595457/",
+   "src": "公式ページ",
    "checked": "2026-12-10",
    "added": "2026-12-10"
   }
