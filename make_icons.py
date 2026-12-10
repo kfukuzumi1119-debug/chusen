@@ -17,7 +17,7 @@ if not os.path.exists(font): font = 'C:/Windows/Fonts/meiryob.ttc'
 im = Image.new('RGB', (1200, 630), NAVY); d = ImageDraw.Draw(im)
 ball(d, 1000, 200, 150)
 d.rectangle([0, 600, 1200, 630], fill=GOLD)
-d.text((80, 170), '抽選ナビ', font=ImageFont.truetype(font, 130), fill=(255,255,255))
+d.text((80, 170), '抽選ノート', font=ImageFont.truetype(font, 130), fill=(255,255,255))
 d.text((84, 350), 'ポケカ・ウイスキー・ゲーム機・限定品', font=ImageFont.truetype(font, 46), fill=(243,226,179))
 d.text((84, 420), '定価で買える抽選販売を、公式の告知で確かめて毎朝まとめ', font=ImageFont.truetype(font, 34), fill=(255,255,255))
 im.save('src/og-image.png')

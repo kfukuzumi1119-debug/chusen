@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kamakurabeniya-fukubukuro-2027-end@chusen.hibitool.com
+DTSTAMP:20261210T030638Z
+DTSTART;TZID=Asia/Tokyo:20261214T225900
+DTEND;TZID=Asia/Tokyo:20261214T235900
+SUMMARY:【抽選締切】鎌倉紅谷 新春福袋2027（クルミッ子）
+DESCRIPTION:応募ページ: https://www.kamakurabeniya.com/blogs/news/happybag2027
+URL:https://www.kamakurabeniya.com/blogs/news/happybag2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kamakurabeniya-fukubukuro-2027-ann@chusen.hibitool.com
+DTSTAMP:20261210T030638Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:【当選発表】鎌倉紅谷 新春福袋2027（クルミッ子）
+DESCRIPTION:12時ごろ、当選者にメール（マイページでも確認可） 購入: 当選連絡後〜12/21 23:59
+URL:https://www.kamakurabeniya.com/blogs/news/happybag2027
+END:VEVENT
+END:VCALENDAR

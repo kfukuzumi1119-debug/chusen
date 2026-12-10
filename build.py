@@ -1,4 +1,4 @@
-# 抽選ナビ（chusen.hibitool.com）を作る
+# 抽選ノート（chusen.hibitool.com）を作る
 # 使い方: python build.py   → docs/ に全ページ（GitHub Pages は main ブランチの /docs を公開。chusen/ 全体が git の作業フォルダ）
 # データは data/lotteries.json だけ。毎朝のルーティンもこれを書き換えて build.py → push する。
 import io, os, json, shutil, html, datetime as dt, urllib.parse
@@ -72,7 +72,7 @@ def cal_links(l):
     e = pt(l.get('end'), True)
     if e:
         a = (e - dt.timedelta(hours=1)).strftime('%Y%m%dT%H%M00'); b = e.strftime('%Y%m%dT%H%M00')
-        out.append(('締切', gcal(f'【抽選締切】{l["title"]}', a, b, f'応募ページ: {l["url"]}\n抽選ナビ: {SITE}l/{l["id"]}.html')))
+        out.append(('締切', gcal(f'【抽選締切】{l["title"]}', a, b, f'応募ページ: {l["url"]}\n抽選ノート: {SITE}l/{l["id"]}.html')))
     if l.get('announce'):
         d = dt.date.fromisoformat(l['announce'])
         out.append(('当選発表', gcal(f'【当選発表】{l["title"]}', d.strftime('%Y%m%d'), (d + dt.timedelta(days=1)).strftime('%Y%m%d'),
@@ -160,7 +160,7 @@ def page(path, title, desc, body, root='', h1=None, crumbs=None, extra_head='', 
 {extra_head}{lds}</head>
 <body>
 <header class="top"><div class="in">
-  <a class="logo" href="{root}./"><span class="ball" aria-hidden="true"></span>抽選ナビ</a>
+  <a class="logo" href="{root}./"><span class="ball" aria-hidden="true"></span>抽選ノート</a>
   <nav class="gnav">{''.join(f'<a href="{root}{g}/">{n}</a>' for g, n, *_ in GENRES)}<a class="bell" href="{root}tsuchi/">通知</a></nav>
 </div></header>
 <main class="in">
@@ -169,8 +169,8 @@ def page(path, title, desc, body, root='', h1=None, crumbs=None, extra_head='', 
 {body}
 </main>
 <footer class="foot"><div class="in">
-  <p class="policy">抽選ナビは、<b>定価で買いたい人</b>のための抽選情報まとめです。各店の公式ページで確かめた抽選だけを載せ、転売相場や買取価格は扱いません。応募の前に必ず公式ページで最新の条件を確かめてください。</p>
-  <p><a href="{root}about/">抽選ナビについて</a>　<a href="{root}tsuchi/">通知の設定</a>　<a href="https://hibitool.com/contact.html">お問い合わせ</a>　<a href="https://hibitool.com/privacy.html">プライバシーポリシー</a>　<a href="https://hibitool.com/">ひびツール</a></p>
+  <p class="policy">抽選ノートは、<b>定価で買いたい人</b>のための抽選情報まとめです。各店の公式ページで確かめた抽選だけを載せ、転売相場や買取価格は扱いません。応募の前に必ず公式ページで最新の条件を確かめてください。</p>
+  <p><a href="{root}about/">抽選ノートについて</a>　<a href="{root}tsuchi/">通知の設定</a>　<a href="https://hibitool.com/contact.html">お問い合わせ</a>　<a href="https://hibitool.com/privacy.html">プライバシーポリシー</a>　<a href="https://hibitool.com/">ひびツール</a></p>
 </div></footer>
 <script src="{root}app.js" defer></script>
 </body>
@@ -218,11 +218,11 @@ TIPS = {
 }
 
 GFAQ = {
-    'pokeca': [('ポケカの抽選はどこでやっていますか？', 'ポケモンセンターオンライン、家電量販店、イオンなどのスーパー、ホビーショップ、ネット通販などで行われます。抽選ナビでは、公式ページで確かめられた抽選を締切が近い順に載せています。'),
-               ('転売価格は載せていますか？', '載せていません。抽選ナビは定価で買いたい人のための情報サイトです。')],
-    'whisky': [('山崎や白州の抽選はどこでありますか？', 'コンビニの通販、スーパーのネットショップ、百貨店、酒販店などで抽選販売があります。抽選ナビでは公式ページで確かめた抽選だけを、締切が近い順に載せています。'),
+    'pokeca': [('ポケカの抽選はどこでやっていますか？', 'ポケモンセンターオンライン、家電量販店、イオンなどのスーパー、ホビーショップ、ネット通販などで行われます。抽選ノートでは、公式ページで確かめられた抽選を締切が近い順に載せています。'),
+               ('転売価格は載せていますか？', '載せていません。抽選ノートは定価で買いたい人のための情報サイトです。')],
+    'whisky': [('山崎や白州の抽選はどこでありますか？', 'コンビニの通販、スーパーのネットショップ、百貨店、酒販店などで抽選販売があります。抽選ノートでは公式ページで確かめた抽選だけを、締切が近い順に載せています。'),
                ('抽選のウイスキーは定価ですか？', '多くはメーカー希望小売価格か、それに送料を足した値段です。各抽選の価格欄で確かめてください。')],
-    'game': [('ゲーム機の抽選はいつ出ますか？', '発売前後や再販のときに、家電量販店やメーカー直販で抽選になることがあります。抽選ナビは毎朝確認して、新しい抽選が出たら載せます。')],
+    'game': [('ゲーム機の抽選はいつ出ますか？', '発売前後や再販のときに、家電量販店やメーカー直販で抽選になることがあります。抽選ノートは毎朝確認して、新しい抽選が出たら載せます。')],
     'limited': [('限定品の抽選には何がありますか？', '限定スニーカー、日本酒、限定コラボ品、福袋などです。公式ページで確かめられた抽選だけを載せています。')],
 }
 
@@ -267,8 +267,8 @@ def main():
 <section class="read"><h2>{H(name)}の抽選に応募するコツ</h2>{tips}</section>
 {faq_html(GFAQ[g])}
 <p class="tolink"><a href="../tsuchi/">新しい{H(name)}の抽選が出たら通知を受け取る →</a></p>'''
-        write(f'{g}/index.html', page(f'{g}/', f'{h1}一覧【受付中・締切順】｜抽選ナビ', f'{lead}締切・当選発表日・応募条件（購入履歴・会員・アプリ）つき。毎朝更新。', body,
-                                      root='../', h1=f'{h1}（受付中・締切順）', crumbs=[('抽選ナビ', './'), (name, None)], ld=[faq_ld(GFAQ[g])]))
+        write(f'{g}/index.html', page(f'{g}/', f'{h1}一覧【受付中・締切順】｜抽選ノート', f'{lead}締切・当選発表日・応募条件（購入履歴・会員・アプリ）つき。毎朝更新。', body,
+                                      root='../', h1=f'{h1}（受付中・締切順）', crumbs=[('抽選ノート', './'), (name, None)], ld=[faq_ld(GFAQ[g])]))
         urls.append(f'{g}/')
 
     # ---- 1件ずつのページ ----
@@ -282,8 +282,8 @@ def main():
 <p class="tolink"><a href="../{l["genre"]}/">{GNAME[l["genre"]]}の抽選一覧へ →</a></p>'''
         names = '・'.join(n for n, _ in l['items'][:3])
         desc = f'{l["store"]}の抽選販売（{names}）。受付{fmt(l.get("start")) + "〜" if l.get("start") else "〜"}{fmt(l["end"], True)}、当選発表・応募条件・価格をまとめました。'
-        write(f'l/{l["id"]}.html', page(f'l/{l["id"]}.html', f'{l["title"]} 抽選販売｜締切{fmt(l["end"], True)}｜抽選ナビ', desc, body, root='../',
-                                        crumbs=[('抽選ナビ', './'), (GNAME[l['genre']], l['genre'] + '/'), (l['store'], None)]))
+        write(f'l/{l["id"]}.html', page(f'l/{l["id"]}.html', f'{l["title"]} 抽選販売｜締切{fmt(l["end"], True)}｜抽選ノート', desc, body, root='../',
+                                        crumbs=[('抽選ノート', './'), (GNAME[l['genre']], l['genre'] + '/'), (l['store'], None)]))
         io.open(os.path.join(PUB, 'l', l['id'] + '.ics'), 'w', encoding='utf-8', newline='').write(ics(l))
         urls.append(f'l/{l["id"]}.html')
 
@@ -291,25 +291,25 @@ def main():
     gcards = ''.join(f'''<a class="gcard gc-{g}" href="{g}/"><span class="gn">{H(name)}</span><span class="gc"><b data-gcount="{g}">{counts[g][0]}</b>件 受付中</span>{f'<span class="gs">ほか {counts[g][1]}件 まもなく開始</span>' if counts[g][1] else ''}</a>''' for g, name, *_ in GENRES)
     soon_end = [l for l in shown if status(l) == 'open'][:5]
     toplist = ''.join(card(l) for l in soon_end)
-    qa = [('抽選ナビとは何ですか？', 'ポケカ・ウイスキー・ゲーム機・限定品の抽選販売を、各店の公式ページで確かめてまとめたサイトです。締切が近い順に並べ、応募条件（購入履歴・会員・アプリなど）でしぼり込めます。'),
+    qa = [('抽選ノートとは何ですか？', 'ポケカ・ウイスキー・ゲーム機・限定品の抽選販売を、各店の公式ページで確かめてまとめたサイトです。締切が近い順に並べ、応募条件（購入履歴・会員・アプリなど）でしぼり込めます。'),
           ('情報はいつ更新されますか？', '毎朝確認して、新しい抽選を追加しています。締め切った抽選は自動で「締め切った抽選」に移ります。'),
           ('新しい抽選が出たら知らせてもらえますか？', 'はい。通知の設定で、ジャンルや「山崎」「30th」などの言葉を登録すると、合う抽選が出た朝にブラウザの通知でお知らせします。'),
           ('応募した抽選の当選発表日を忘れそうです', '各抽選の「応募した」を押すと、トップページの「応募した抽選」に当選発表日と購入期間がまとまって表示されます。Googleカレンダーやスマホのカレンダーにも登録できます。'),
-          ('転売相場は載っていますか？', '載せていません。抽選ナビは定価で買いたい人のための情報サイトです。')]
-    body = f'''<section class="hero"><h1>抽選ナビ<small>ポケカ・ウイスキー・ゲーム機・限定品の抽選販売まとめ</small></h1>
+          ('転売相場は載っていますか？', '載せていません。抽選ノートは定価で買いたい人のための情報サイトです。')]
+    body = f'''<section class="hero"><h1>抽選ノート<small>ポケカ・ウイスキー・ゲーム機・限定品の抽選販売まとめ</small></h1>
 <p>入手しにくい商品を<b>定価で買える抽選</b>を、各店の<b>公式ページで確かめて</b>毎朝まとめています。応募条件でしぼり込み、締切と当選発表日はカレンダーへ。<span class="upd">{upd_s} 更新</span></p></section>
 <nav class="gcards" aria-label="ジャンル">{gcards}</nav>
 <section class="sec mine" id="mine" hidden><h2 class="band band-mine">応募した抽選<small>当選発表日と購入期間</small></h2><div id="mineList"></div><p class="hint">この端末のブラウザにだけ保存しています。</p></section>
 <section class="sec"><h2 class="band">締切が近い抽選<small>全ジャンル</small></h2><div class="list" data-list="open">{toplist or '<p class="empty">いま受付中の抽選はありません。</p>'}</div></section>
-<section class="read"><h2>抽選ナビの使い方</h2>
+<section class="read"><h2>抽選ノートの使い方</h2>
 <h3>1. 応募できる抽選だけ表示する</h3><p>ジャンルのページで「購入履歴なしでOK」「指定カード不要」「アプリ不要」などを押すと、自分が応募できる抽選だけが残ります。</p>
 <h3>2. 締切と当選発表をカレンダーに入れる</h3><p>各抽選の「締切をGoogleカレンダーへ」「当選発表をGoogleカレンダーへ」、またはカレンダー用ファイル（.ics）で、iPhone・Android のカレンダーに登録できます。</p>
 <h3>3. 応募したら「応募した」を押す</h3><p>トップページに、応募した抽選の当選発表日と購入期間がまとまって表示されます。当選したのに買い忘れた、を防げます。</p>
 <h3>4. 欲しい物だけ通知</h3><p><a href="tsuchi/">通知の設定</a>でジャンルや言葉（「山崎」「30th」など）を登録すると、合う抽選が出た朝にお知らせします。</p></section>
 {faq_html(qa)}'''
-    write('index.html', page('', '抽選ナビ｜ポケカ・ウイスキー・ゲーム機の抽選販売まとめ【受付中・締切順】',
+    write('index.html', page('', '抽選ノート｜ポケカ・ウイスキー・ゲーム機の抽選販売まとめ【受付中・締切順】',
                              'ポケモンカード・山崎や響などのウイスキー・ゲーム機・限定品の抽選販売を、公式ページで確かめて毎朝まとめています。応募条件でしぼり込み、締切・当選発表はカレンダーへ、新しい抽選は通知でお知らせ。', body,
-                             ld=[faq_ld(qa), {'@context': 'https://schema.org', '@type': 'WebSite', 'name': '抽選ナビ', 'url': SITE}]))
+                             ld=[faq_ld(qa), {'@context': 'https://schema.org', '@type': 'WebSite', 'name': '抽選ノート', 'url': SITE}]))
 
     # ---- 通知の設定 ----
     gchk = ''.join(f'<label class="ck"><input type="checkbox" name="pg" value="{g}"> {H(n)}</label>' for g, n, *_ in GENRES)
@@ -353,23 +353,23 @@ function pushReady() { return (pushGenres().length || pushWords().length) ? "" :
 })();
 </script>
 <script src="../push-client.js"></script>'''
-    write('tsuchi/index.html', page('tsuchi/', '新しい抽選の通知を受け取る｜抽選ナビ', 'ポケカ・ウイスキー・ゲーム機・限定品の新しい抽選販売が出たら、ブラウザの通知でお知らせします。ジャンルや「山崎」「30th」などの言葉で選べます。',
-                                    body, root='../', h1='新しい抽選の通知', crumbs=[('抽選ナビ', './'), ('通知', None)]))
+    write('tsuchi/index.html', page('tsuchi/', '新しい抽選の通知を受け取る｜抽選ノート', 'ポケカ・ウイスキー・ゲーム機・限定品の新しい抽選販売が出たら、ブラウザの通知でお知らせします。ジャンルや「山崎」「30th」などの言葉で選べます。',
+                                    body, root='../', h1='新しい抽選の通知', crumbs=[('抽選ノート', './'), ('通知', None)]))
     urls.append('tsuchi/')
 
     # ---- このサイトについて ----
     body = '''<section class="read">
-<h2>定価で買いたい人のための抽選情報</h2><p>人気のポケモンカード、山崎・白州・響などのウイスキー、新型ゲーム機や限定品は、抽選でしか定価で買えないことがよくあります。でも抽選はお店ごとに告知の場所も応募条件もバラバラで、受付は数日で終わります。抽選ナビは、それを1か所で見られるようにしたサイトです。</p>
+<h2>定価で買いたい人のための抽選情報</h2><p>人気のポケモンカード、山崎・白州・響などのウイスキー、新型ゲーム機や限定品は、抽選でしか定価で買えないことがよくあります。でも抽選はお店ごとに告知の場所も応募条件もバラバラで、受付は数日で終わります。抽選ノートは、それを1か所で見られるようにしたサイトです。</p>
 <h2>載せる基準</h2><ul>
 <li><b>公式の告知で確かめた抽選だけ</b>を載せます。お店の公式ページ（または公式の発表）で、受付期間・応募条件を確かめ、確かめた日を各抽選に書いています。</li>
 <li>まとめサイトやSNSの書き込みだけで確かめられない抽選は載せません。</li>
 <li>転売相場・買取価格・転売を勧める情報は扱いません。</li>
 <li>応募条件・価格・日程はお店の都合で変わることがあります。応募の前に必ず公式ページを見てください。</li></ul>
 <h2>更新</h2><p>毎朝、各店の公式ページを確認して新しい抽選を追加します。締め切った抽選は自動で一覧の下に移り、2週間で一覧から外れます。</p>
-<h2>運営</h2><p>抽選ナビは、暮らしの小さな道具を集めた<a href="https://hibitool.com/">ひびツール</a>のひとつです。載っている情報の誤りや、載せてほしい抽選は<a href="https://hibitool.com/contact.html">お問い合わせ</a>からお知らせください。</p>
+<h2>運営</h2><p>抽選ノートは、暮らしの小さな道具を集めた<a href="https://hibitool.com/">ひびツール</a>のひとつです。載っている情報の誤りや、載せてほしい抽選は<a href="https://hibitool.com/contact.html">お問い合わせ</a>からお知らせください。</p>
 </section>'''
-    write('about/index.html', page('about/', '抽選ナビについて（載せる基準・更新）｜抽選ナビ', '抽選ナビは、ポケカ・ウイスキー・ゲーム機・限定品の抽選販売を公式の告知で確かめてまとめるサイトです。載せる基準と更新のしかた。',
-                                   body, root='../', h1='抽選ナビについて', crumbs=[('抽選ナビ', './'), ('このサイトについて', None)]))
+    write('about/index.html', page('about/', '抽選ノートについて（載せる基準・更新）｜抽選ノート', '抽選ノートは、ポケカ・ウイスキー・ゲーム機・限定品の抽選販売を公式の告知で確かめてまとめるサイトです。載せる基準と更新のしかた。',
+                                   body, root='../', h1='抽選ノートについて', crumbs=[('抽選ノート', './'), ('このサイトについて', None)]))
     urls.append('about/')
 
     # ---- data.json（ページの「応募した抽選」と通知サーバーが読む） ----
