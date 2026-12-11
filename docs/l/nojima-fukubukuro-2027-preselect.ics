@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nojima-fukubukuro-2027-preselect-end@chusen.hibitool.com
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Asia/Tokyo:20261213T225900
+DTEND;TZID=Asia/Tokyo:20261213T235900
+SUMMARY:【抽選締切】ノジマオンライン 福袋2027 事前抽選（PS5・Switch 2入り福袋あり）
+DESCRIPTION:応募ページ: https://online.nojima.co.jp/contents/fukubukuro/
+URL:https://online.nojima.co.jp/contents/fukubukuro/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nojima-fukubukuro-2027-preselect-ann@chusen.hibitool.com
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:【当選発表】ノジマオンライン 福袋2027 事前抽選（PS5・Switch 2入り福袋あり）
+DESCRIPTION:ごろ、当選者にメールで連絡 購入: 2027/1/1〜順次お届け予定
+URL:https://online.nojima.co.jp/contents/fukubukuro/
+END:VEVENT
+END:VCALENDAR
