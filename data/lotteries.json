@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:22",
+ "updated": "2026-12-14T21:25",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1409,6 +1409,116 @@
    ],
    "url": "https://livepocket.jp/e/ol89v",
    "announceNote": ""
+  },
+  {
+   "id": "aeonstyle-tcg-2612",
+   "genre": "pokeca",
+   "title": "イオンスタイルオンライン ポケカ 30th CELEBRATION・スペシャルデッキセットMEGA・ワンピースカード OP-18",
+   "store": "イオンスタイルオンライン",
+   "area": [
+    "全国"
+   ],
+   "items": [
+    [
+     "ポケカ MEGA 拡張パック 30th CELEBRATION 20パックセット",
+     "7,194円（税込）"
+    ],
+    [
+     "ポケカ MEGA スペシャルデッキセットMEGA（メガオーダイル・メガカイリュー・メガゲンガー）",
+     "5,500円（税込）"
+    ],
+    [
+     "ワンピースカード 神の支配【OP-18】24パックセット",
+     "5,755円（税込）"
+    ]
+   ],
+   "itemsNote": "各商品1人1点・1商品につき1世帯1回。2027/1/15以降に順次発送（店舗受取りは不可）。",
+   "how": "web",
+   "start": "2026-12-15T11:00",
+   "end": "2026-12-16T23:59",
+   "announce": "2026-12-23",
+   "announceNote": "12:00ごろ 当選者にだけメール",
+   "buy": "12/23 12:00〜12/24 23:59（当選メールのURLから購入）",
+   "cond": [
+    "member",
+    "card"
+   ],
+   "condText": [
+    "イオンスタイルオンライン会員",
+    "応募者と同じ名義のイオンカードで購入する人に限る"
+   ],
+   "url": "https://aeonretail.com/Page/k-lottery_cardgame.aspx",
+   "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pbandai-onepiece-eb05-2701",
+   "genre": "game",
+   "title": "プレミアムバンダイ ワンピースカード Heroines Edition vol.2【EB-05】（2次・2027年1月発送分）",
+   "store": "プレミアムバンダイ（バンダイカードショップ）",
+   "area": [
+    "全国"
+   ],
+   "items": [
+    [
+     "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】1BOX（24パック）",
+     "5,760円（税込）"
+    ]
+   ],
+   "itemsNote": "おひとり様1個まで。BOX販売のみ。2027年1月発送予定。",
+   "how": "web",
+   "start": "2026-12-14T12:00",
+   "end": "2026-12-20T23:00",
+   "announce": "",
+   "announceNote": "2026年12月下旬",
+   "buy": "応募時に決済（クレジットカード前払い・プレバンPay・ペイディ）",
+   "cond": [
+    "member"
+   ],
+   "condText": [
+    "プレミアムバンダイ会員（バンダイナムコID）",
+    "クーポン・ポイントは使えない"
+   ],
+   "url": "https://p-bandai.jp/item/item-1000262943/",
+   "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "opcg-kumamoto-pcc-2612",
+   "genre": "game",
+   "title": "ONE PIECEカードゲーム公式ショップ熊本店 プレミアムカードコレクション -熊本県スペシャル- 事前抽選",
+   "store": "ONE PIECEカードゲーム 公式ショップ 熊本店",
+   "area": [
+    "熊本県"
+   ],
+   "items": [
+    [
+     "プレミアムカードコレクション -熊本県スペシャル-",
+     "公式ページで確認"
+    ]
+   ],
+   "itemsNote": "1人1回まで申し込み可。",
+   "how": "web",
+   "start": "2026-12-11T10:00",
+   "end": "2026-12-15T23:59",
+   "announce": "",
+   "announceNote": "",
+   "buy": "12/21〜12/27 熊本店で購入（購入チケット画面・会員情報・本人確認書類を照合）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "公式の抽選ページから申し込み",
+    "購入はお一人様1日1回。顔認証で購入制限を確認",
+    "指定の集合時間を過ぎると購入できない"
+   ],
+   "url": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/news/important/20261210.html",
+   "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
   }
  ]
 }

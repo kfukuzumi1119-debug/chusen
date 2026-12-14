@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aeonstyle-tcg-2612-end@chusen.hibitool.com
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20261216T225900
+DTEND;TZID=Asia/Tokyo:20261216T235900
+SUMMARY:【抽選締切】イオンスタイルオンライン ポケカ 30th CELEBRATION・スペシャルデッキセットMEGA・ワンピースカード OP-18
+DESCRIPTION:応募ページ: https://aeonretail.com/Page/k-lottery_cardgame.aspx
+URL:https://aeonretail.com/Page/k-lottery_cardgame.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aeonstyle-tcg-2612-ann@chusen.hibitool.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:【当選発表】イオンスタイルオンライン ポケカ 30th CELEBRATION・スペシャルデッキセットMEGA・ワンピースカード OP-18
+DESCRIPTION:12:00ごろ 当選者にだけメール 購入: 12/23 12:00〜12/24 23:59（当選メールのURLから購入）
+URL:https://aeonretail.com/Page/k-lottery_cardgame.aspx
+END:VEVENT
+END:VCALENDAR
