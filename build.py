@@ -104,6 +104,20 @@ def ics(l):
     return '\r\n'.join(lines) + '\r\n'
 
 
+PREFS = '北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split()
+
+
+def area_of(l):
+    a = l.get('area') or ['全国']
+    return [x for x in a if x == '全国' or x in PREFS] or ['全国']
+
+
+def area_label(l):
+    a = area_of(l)
+    if '全国' in a: return '全国'
+    return '・'.join(x if x == '北海道' else x[:-1] for x in a[:3]) + ('ほか' if len(a) > 3 else '')
+
+
 def card(l, root='', link=True):
     st = status(l)
     tags = ''.join(f'<li class="t t-{c}" title="{H(COND[c][1])}">{H(COND[c][0])}</li>' for c in l.get('cond', []))
@@ -116,8 +130,8 @@ def card(l, root='', link=True):
     cals = ''.join(f'<a class="cal" href="{H(u)}" target="_blank" rel="noopener">{k}をGoogleカレンダーへ</a>' for k, u in cal_links(l))
     title = f'<a href="{root}l/{l["id"]}.html">{H(l["title"])}</a>' if link else H(l['title'])
     conds = ''.join(f'<li>{H(c)}</li>' for c in l.get('condText', []))
-    return f'''<article class="card" data-id="{l["id"]}" data-g="{l["genre"]}" data-start="{l.get("start", "")}" data-end="{l.get("end", "")}" data-c="{" ".join(l.get("cond", []))}" data-how="{l.get("how", "web")}" data-st="{st}">
-  <p class="c-top"><span class="g g-{l["genre"]}">{GNAME[l["genre"]]}</span><span class="store">{H(l["store"])}</span><span class="how how-{l.get("how", "web")}">{HOW[l.get("how", "web")]}</span></p>
+    return f'''<article class="card" data-id="{l["id"]}" data-g="{l["genre"]}" data-start="{l.get("start", "")}" data-end="{l.get("end", "")}" data-c="{" ".join(l.get("cond", []))}" data-how="{l.get("how", "web")}" data-area="{" ".join(area_of(l))}" data-st="{st}">
+  <p class="c-top"><span class="g g-{l["genre"]}">{GNAME[l["genre"]]}</span><span class="store">{H(l["store"])}</span><span class="area{' area-local' if '全国' not in area_of(l) else ''}" title="{H(l.get('areaNote') or ('全国から応募・購入できます' if '全国' in area_of(l) else 'この地域のお店で受け取り・購入'))}">{H(area_label(l))}</span><span class="how how-{l.get("how", "web")}">{HOW[l.get("how", "web")]}</span></p>
   <h3 class="c-title">{title}</h3>
   <p class="c-when"><span class="left" data-left></span><span class="per">受付 {period}</span></p>
   <ul class="items">{items}</ul>
@@ -187,7 +201,9 @@ def faq_html(qa):
     return '<section class="read"><h2>よくある質問</h2><dl class="faq">' + ''.join(f'<dt>{H(q)}</dt><dd>{H(a)}</dd>' for q, a in qa) + '</dl></section>'
 
 
-FILTERS = '''<div class="filters" hidden><p class="f-lbl">応募条件でしぼる</p>
+FILTERS = '''<div class="filters" hidden><p class="f-lbl"><label for="prefSel">住んでいる所</label></p>
+<select id="prefSel" class="pref" data-pref><option value="">すべての地域</option>''' + ''.join(f'<option>{p}</option>' for p in PREFS) + '''</select>
+<p class="f-lbl f-lbl2">応募条件でしぼる</p>
 <button type="button" class="chip" data-f="nohistory" aria-pressed="false">購入履歴なしでOK</button>
 <button type="button" class="chip" data-f="nocard" aria-pressed="false">指定カード不要</button>
 <button type="button" class="chip" data-f="noapp" aria-pressed="false">アプリ不要</button>
@@ -302,7 +318,7 @@ def main():
 <section class="sec mine" id="mine" hidden><h2 class="band band-mine">応募した抽選<small>当選発表日と購入期間</small></h2><div id="mineList"></div><p class="hint">この端末のブラウザにだけ保存しています。</p></section>
 <section class="sec"><h2 class="band">締切が近い抽選<small>全ジャンル</small></h2><div class="list" data-list="open">{toplist or '<p class="empty">いま受付中の抽選はありません。</p>'}</div></section>
 <section class="read"><h2>抽選ノートの使い方</h2>
-<h3>1. 応募できる抽選だけ表示する</h3><p>ジャンルのページで「購入履歴なしでOK」「指定カード不要」「アプリ不要」などを押すと、自分が応募できる抽選だけが残ります。</p>
+<h3>1. 応募できる抽選だけ表示する</h3><p>ジャンルのページで「購入履歴なしでOK」「指定カード不要」「アプリ不要」などを押すと、自分が応募できる抽選だけが残ります。「住んでいる所」で都道府県を選ぶと、全国の抽選と、その都道府県のお店の抽選だけになります（選んだ所は次から覚えています）。</p>
 <h3>2. 締切と当選発表をカレンダーに入れる</h3><p>各抽選の「締切をGoogleカレンダーへ」「当選発表をGoogleカレンダーへ」、またはカレンダー用ファイル（.ics）で、iPhone・Android のカレンダーに登録できます。</p>
 <h3>3. 応募したら「応募した」を押す</h3><p>トップページに、応募した抽選の当選発表日と購入期間がまとまって表示されます。当選したのに買い忘れた、を防げます。</p>
 <h3>4. 欲しい物だけ通知</h3><p><a href="tsuchi/">通知の設定</a>でジャンルや言葉（「山崎」「30th」など）を登録すると、合う抽選が出た朝にお知らせします。</p></section>
@@ -373,7 +389,7 @@ function pushReady() { return (pushGenres().length || pushWords().length) ? "" :
     urls.append('about/')
 
     # ---- data.json（ページの「応募した抽選」と通知サーバーが読む） ----
-    slim = [{k: l.get(k, '') for k in ('id', 'genre', 'title', 'store', 'start', 'end', 'announce', 'announceNote', 'buy', 'url', 'added')} for l in L]
+    slim = [{k: l.get(k, '') for k in ('id', 'genre', 'title', 'store', 'start', 'end', 'announce', 'announceNote', 'buy', 'url', 'added')} | {'area': area_of(l)} for l in L]
     write('data.json', json.dumps({'updated': data['updated'], 'lotteries': slim}, ensure_ascii=False, separators=(',', ':')))
 
     # ---- 共通ファイル ----

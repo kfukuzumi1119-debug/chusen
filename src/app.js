@@ -62,8 +62,11 @@
 
   // 応募条件でしぼる
   var fbox = document.querySelector(".filters"), on = {};
+  var PKEY = "chusen-pref", psel = document.querySelector("[data-pref]"), pref = "";
+  try { pref = localStorage.getItem(PKEY) || ""; } catch (e) {}
   function pass(el) {
-    var c = (el.dataset.c || "").split(" "), how = el.dataset.how;
+    var c = (el.dataset.c || "").split(" "), how = el.dataset.how, ar = (el.dataset.area || "全国").split(" ");
+    if (pref && ar.indexOf("全国") < 0 && ar.indexOf(pref) < 0) return false;
     if (on.nohistory && c.indexOf("history") >= 0) return false;
     if (on.nocard && c.indexOf("card") >= 0) return false;
     if (on.noapp && (c.indexOf("app") >= 0 || how === "app")) return false;
@@ -76,7 +79,7 @@
     var n = 0;
     document.querySelectorAll(".card").forEach(function (el) { var ok = pass(el); el.hidden = !ok; if (ok && el.dataset.st === "open") n++; });
     var cnt = document.querySelector("[data-count]");
-    if (cnt) cnt.textContent = Object.keys(on).some(function (k) { return on[k]; }) ? "受付中のうち " + n + "件が当てはまります" : "";
+    if (cnt) cnt.textContent = (pref || Object.keys(on).some(function (k) { return on[k]; })) ? "受付中のうち " + n + "件が当てはまります" : "";
     refreshSections();
   }
   if (fbox) {
@@ -88,6 +91,15 @@
       fbox.querySelectorAll(".chip").forEach(function (x) { x.setAttribute("aria-pressed", !!on[x.dataset.f]); });
       applyFilter();
     });
+    if (psel) {
+      psel.value = pref;
+      psel.addEventListener("change", function () {
+        pref = psel.value;
+        try { if (pref) localStorage.setItem(PKEY, pref); else localStorage.removeItem(PKEY); } catch (e) {}
+        applyFilter();
+      });
+      if (pref) applyFilter();
+    }
   }
   refreshSections();
 

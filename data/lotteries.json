@@ -57,7 +57,10 @@
    "url": "https://aeonshop.com/forms/premium_experience",
    "src": "公式ページ",
    "checked": "2026-12-09",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "iy-hibiki21-2612",
@@ -100,7 +103,10 @@
    "url": "https://iyec.itoyokado.co.jp/shop/pages/apply_RLlottery.aspx",
    "src": "公式ページ",
    "checked": "2026-12-13",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "famima-yamazaki-hakushu-2026",
@@ -135,7 +141,10 @@
    "url": "https://famima-online.family.co.jp/search?contentsCode=2612sun",
    "src": "公式ページと報道",
    "checked": "2026-12-09",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "mitsukoshi-tokoname-nikka-2612",
@@ -180,7 +189,10 @@
    "url": "https://www.mitsukoshi.mistore.jp/nagoya/minishop/tokoname_shopnews_list/shopnews052111.html",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "愛知県"
+   ]
   },
   {
    "id": "hombo-mars-lepapillon-2612",
@@ -211,7 +223,10 @@
    "url": "https://www.shop-hombo.jp/SHOP/50857.html",
    "src": "公式ページ",
    "checked": "2026-12-11",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "edion-pokeca-fukubukuro-2027",
@@ -250,7 +265,10 @@
    "url": "https://edion-cp.com/edionnet01031",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "gangi-stellamiracle-2612",
@@ -282,7 +300,10 @@
    "url": "https://www.gangi.co.jp/blog/drawsale-726",
    "src": "公式ページ",
    "checked": "2026-12-09",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "kamakurabeniya-fukubukuro-2027",
@@ -317,7 +338,10 @@
    "url": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
    "src": "公式ページと報道",
    "checked": "2026-12-13",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "rakutenbooks-30th-cardset-2612",
@@ -349,7 +373,10 @@
    "url": "https://books.rakuten.co.jp/rb/18595457/",
    "src": "公式ページ",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "rakutenbooks-pokeca-box-2612",
@@ -384,7 +411,10 @@
    "url": "https://books.rakuten.co.jp/rb/18537078/",
    "src": "公式ページ",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "rakutenbooks-onepiece-op17-18-2612",
@@ -419,7 +449,10 @@
    "url": "https://books.rakuten.co.jp/rb/18812865/",
    "src": "公式ページ",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "pbandai-onepiece-op16-2701",
@@ -449,7 +482,10 @@
    "url": "https://p-bandai.jp/item/item-1000262353/",
    "src": "公式ページ",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "furuichi-onepiece-st37-38-2612",
@@ -485,7 +521,11 @@
    "url": "https://www.furu1.net/news/news_information/wpcg20261219",
    "src": "公式ページ",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "全国"
+   ],
+   "areaNote": "全国の古本市場・ふるいちの店舗。取り扱い店舗は公式で確認"
   },
   {
    "id": "yamashiroya-onepiece-st37-38-2612",
@@ -521,7 +561,10 @@
    "url": "https://livepocket.jp/e/xmas6",
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "東京都"
+   ]
   },
   {
    "id": "furuichi-myodani-30th-2612",
@@ -553,7 +596,10 @@
    "url": "https://livepocket.jp/e/qfjql",
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "兵庫県"
+   ]
   },
   {
    "id": "cardstadium-shuri-30th-2612",
@@ -584,7 +630,10 @@
    "url": "https://livepocket.jp/e/1hktw",
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-10",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "area": [
+    "沖縄県"
+   ]
   },
   {
    "id": "greenbeans-whisky-2612",
@@ -626,7 +675,14 @@
    "url": "https://service.greenbeans.com/media/feature/whiskycp_2612/",
    "src": "公式ページ",
    "checked": "2026-12-13",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "area": [
+    "東京都",
+    "神奈川県",
+    "千葉県",
+    "埼玉県"
+   ],
+   "areaNote": "グリーンビーンズの配達エリアだけ。届けられる住所かは公式で確認"
   },
   {
    "id": "famima-nikka-2612",
@@ -660,7 +716,10 @@
    "url": "https://famima-online.family.co.jp/search?contentsCode=2612nikka",
    "src": "報道",
    "checked": "2026-12-13",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "amiami-akiba-murasamekai-2612",
@@ -690,7 +749,10 @@
    "url": "https://livepocket.jp/e/bqpun",
    "src": "報道",
    "checked": "2026-12-11",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "area": [
+    "東京都"
+   ]
   },
   {
    "id": "builders-note-resale-autumn-2612",
@@ -720,7 +782,10 @@
    "url": "https://x.com/BUILDERS_NOTE/status/2129516214200541671",
    "src": "公式X",
    "checked": "2026-12-11",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "nojima-fukubukuro-2027-preselect",
@@ -750,7 +815,10 @@
    "url": "https://online.nojima.co.jp/contents/fukubukuro/",
    "src": "公式ページ（検索結果の記載）",
    "checked": "2026-12-11",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "imadeya-lottery-2612",
@@ -802,7 +870,12 @@
    "url": "https://imadeya.co.jp/blogs/news/imadeya-12%E6%9C%88-%E6%8A%BD%E9%81%B8%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "area": [
+    "東京都",
+    "千葉県"
+   ],
+   "areaNote": "IMADEYA の店舗（千葉・東京）で参加券をもらい、同じ店で受け取り"
   },
   {
    "id": "hamazushi-sirotan-fukubako-2027",
@@ -833,7 +906,11 @@
    "url": "https://www.hama-sushi.co.jp/topics/2026/1209000884.html",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "area": [
+    "全国"
+   ],
+   "areaNote": "全国のはま寿司。受け取る店舗を応募時に選ぶ"
   },
   {
    "id": "mitsukoshi-nihombashi-whisky3-2612",
@@ -867,7 +944,10 @@
    "url": "https://www.mistore.jp/store/nihombashi/shops/foods/liquor/shopnews_list/shopnews00041.html",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "area": [
+    "東京都"
+   ]
   },
   {
    "id": "saburomaru-sangokushi40-2612",
@@ -897,7 +977,10 @@
    "url": "https://www.wakatsuru.co.jp/saburomaru/information/sangokushi_40/",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "area": [
+    "全国"
+   ]
   },
   {
    "id": "kintetsu-yoshu-fukubukuro-2027",
@@ -935,7 +1018,10 @@
    "url": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
    "src": "公式ページ",
    "checked": "2026-12-14",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "area": [
+    "大阪府"
+   ]
   },
   {
    "id": "edion-fukubukuro-2027",
@@ -965,7 +1051,10 @@
    "url": "https://game.watch.impress.co.jp/docs/news/2162435.html",
    "src": "報道（公式発表）",
    "checked": "2026-12-14",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "area": [
+    "全国"
+   ]
   }
  ]
 }
