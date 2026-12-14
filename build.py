@@ -275,7 +275,7 @@ def main():
         counts[g] = (len(op), len(so))
         empty = '<p class="empty" data-empty>いま受付中の抽選はありません。毎朝確認して、見つかりしだい載せます。<a href="../tsuchi/">通知をオン</a>にしておくと、新しい抽選が出た朝にお知らせします。</p>'
         tips = ''.join(f'<h3>{H(a)}</h3><p>{H(b)}</p>' for a, b in TIPS[g])
-        body = f'''<p class="lead">{H(lead)}各店の<b>公式ページで確かめた抽選だけ</b>を載せています。<span class="upd">{upd_s} 更新・毎朝更新</span></p>
+        body = f'''<p class="lead">{H(lead)}各店の<b>公式ページで確かめた抽選だけ</b>を載せています。<span class="upd">{upd_s} 更新・朝と夕方に更新</span></p>
 {FILTERS}
 <section class="sec" data-sec="open"><h2 class="band">受付中<small>締切が近い順</small></h2><div class="list" data-list="open">{''.join(card(l, '../') for l in op)}</div>{empty if not op else ''}</section>
 <section class="sec" data-sec="soon"{'' if so else ' hidden'}><h2 class="band band-soon">これから受付開始</h2><div class="list" data-list="soon">{''.join(card(l, '../') for l in so)}</div></section>
