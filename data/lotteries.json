@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:58",
+ "updated": "2026-12-14T21:22",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1055,6 +1055,360 @@
    "area": [
     "全国"
    ]
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "tsutaya-tosu-30th-2612",
+   "genre": "pokeca",
+   "title": "TSUTAYA鳥栖店（佐賀）ポケカ 30th CELEBRATION 1BOX",
+   "store": "TSUTAYA鳥栖店（佐賀県鳥栖市）",
+   "area": [
+    "佐賀県"
+   ],
+   "items": [
+    [
+     "MEGA 拡張パック 30th CELEBRATION 1BOX（20パック）",
+     "7,200円（税込）"
+    ]
+   ],
+   "start": "2026-12-14T10:00",
+   "end": "2026-12-20T22:00",
+   "announce": "2026-12-23",
+   "announceNote": "18:00ごろまで",
+   "buy": "12/24 10:00〜12/27 22:00 店頭で購入",
+   "url": "https://livepocket.jp/e/upl1c",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ],
+   "itemsNote": ""
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "futaba-aeonfukuoka-30th-2612",
+   "genre": "pokeca",
+   "title": "フタバ図書TSUTAYA TERA イオンモール福岡店 ポケカ 30th CELEBRATION",
+   "store": "フタバ図書TSUTAYA TERA イオンモール福岡店（福岡県）",
+   "area": [
+    "福岡県"
+   ],
+   "items": [
+    [
+     "MEGA 拡張パック 30th CELEBRATION",
+     "公式ページで確認"
+    ]
+   ],
+   "start": "2026-12-12T15:00",
+   "end": "2026-12-15T21:00",
+   "announce": "2026-12-16",
+   "announceNote": "営業時間中",
+   "buy": "12/19 10:00〜12/21 21:00 店頭で購入",
+   "url": "https://livepocket.jp/e/cz6rf",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ],
+   "itemsNote": ""
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "keibunsha-fukuyamanishi-30th-2612",
+   "genre": "pokeca",
+   "title": "啓文社コア福山西店（広島）ポケカ 30th CELEBRATION 再販",
+   "store": "啓文社コア福山西店（広島県福山市）",
+   "area": [
+    "広島県"
+   ],
+   "items": [
+    [
+     "MEGA 拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "1人1BOXのみ。",
+   "start": "2026-12-12T16:52",
+   "end": "2026-12-20T21:59",
+   "announce": "2026-12-21",
+   "announceNote": "予定",
+   "buy": "12/24 9:00〜12/27 閉店まで 店頭で購入",
+   "url": "https://livepocket.jp/e/al4pv",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ]
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "tsutaya-morimachi-30th-2701",
+   "genre": "pokeca",
+   "title": "TSUTAYA森町店（大分）ポケカ 30th CELEBRATION 新春再販分",
+   "store": "TSUTAYA森町店（大分県大分市）",
+   "area": [
+    "大分県"
+   ],
+   "items": [
+    [
+     "MEGA 拡張パック 30th CELEBRATION 1BOX（20パック）",
+     "7,200円（税込）"
+    ]
+   ],
+   "start": "2026-12-13T10:30",
+   "end": "2026-12-20T12:00",
+   "announce": "2026-12-21",
+   "announceNote": "12:00〜予定",
+   "buy": "2027/1/1 10時〜 店頭で購入",
+   "url": "https://livepocket.jp/e/bl-89",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ],
+   "itemsNote": ""
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "kiddyland-fujimi-pokeca-2612",
+   "genre": "pokeca",
+   "title": "キデイランド ららぽーと富士見店（埼玉）ポケカ 購入券抽選（拡張パック・スターターなど10種）",
+   "store": "キデイランド ららぽーと富士見店（埼玉県）",
+   "area": [
+    "埼玉県"
+   ],
+   "items": [
+    [
+     "拡張パック ハドウシーカー",
+     "1パック200円（税込）"
+    ],
+    [
+     "拡張パック ストームエメラルダ",
+     "1パック200円（税込）"
+    ],
+    [
+     "拡張パック ニンジャスピナー",
+     "1パック180円（税込）"
+    ],
+    [
+     "拡張パック ムニキスゼロ",
+     "1パック180円（税込）"
+    ],
+    [
+     "MEGA スターターセット（ニャオハ＆マスカーニャ／イーブイ／ゾロア＆ゾロアーク）",
+     "各1,800円（税込）"
+    ],
+    [
+     "スターターデッキ＆ビルドセット（古代のコライドンex／未来のミライドンex）",
+     "各3,600円（税込）"
+    ],
+    [
+     "スペシャルデッキセットMEGA",
+     "5,500円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ（LivePocket で「キデイランドららぽーと富士見店」と検索）。",
+   "start": "2026-12-12T10:00",
+   "end": "2026-12-14T23:59",
+   "announce": "2026-12-18",
+   "announceNote": "18:00ごろまで",
+   "buy": "12/19〜12/21 店頭で購入",
+   "url": "https://livepocket.jp/e/r6zl_",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ]
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "kiddyland-fujimi-tcg-2612",
+   "genre": "game",
+   "title": "キデイランド ららぽーと富士見店（埼玉）ワンピースカード・ドラゴンボールFW 購入券抽選",
+   "store": "キデイランド ららぽーと富士見店（埼玉県）",
+   "area": [
+    "埼玉県"
+   ],
+   "items": [
+    [
+     "ワンピースカード 拡張パック 神の支配【OP-18】",
+     "1パック240円（税込）・1BOXまで"
+    ],
+    [
+     "ワンピースカード 拡張パック 世界最強の戦士",
+     "1パック240円（税込）・1BOXまで"
+    ],
+    [
+     "ドラゴンボールFW スタートデッキex「進化の境地」ほか",
+     "1個2,640円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。",
+   "start": "2026-12-12T10:00",
+   "end": "2026-12-14T23:59",
+   "announce": "2026-12-18",
+   "announceNote": "18:00ごろまで",
+   "buy": "12/19〜12/21 店頭で購入",
+   "url": "https://livepocket.jp/e/lvq5u",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ]
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "cardwings-hachioji-2612",
+   "genre": "game",
+   "title": "CARDWINGS八王子駅前店 ワンピースカード ST-37／ST-38・デュエマ・遊戯王 抽選",
+   "store": "CARDWINGS八王子駅前店（東京都）",
+   "area": [
+    "東京都"
+   ],
+   "items": [
+    [
+     "ワンピースカード スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+     "1,430円（税込）"
+    ],
+    [
+     "ワンピースカード スタートデッキ バロックワークス【ST-38】",
+     "1,430円（税込）"
+    ],
+    [
+     "デュエル・マスターズ 逆札篇 第4弾 邪神vs邪神Ⅲ",
+     "6,000円（税込）"
+    ],
+    [
+     "遊戯王 THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+     "4,950円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。",
+   "start": "2026-12-13T14:00",
+   "end": "2026-12-15T23:59",
+   "announce": "2026-12-15",
+   "buy": "12/19 開店〜12/20 営業終了まで 店頭で購入（当選者本人のみ）",
+   "url": "https://livepocket.jp/e/tkeel",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ],
+   "announceNote": ""
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "kiddyland-futakotamagawa-nijisanji-2612",
+   "genre": "game",
+   "title": "キデイランド二子玉川店 にじさんじカードゲーム COLORS IGNITION 購入券抽選",
+   "store": "キデイランド二子玉川店（東京都）",
+   "area": [
+    "東京都"
+   ],
+   "items": [
+    [
+     "NIJISANJI 7 Colors Card Game ブースターパック「COLORS IGNITION 虹の幕開け」",
+     "1パック440円（税込）"
+    ]
+   ],
+   "start": "2026-12-14T10:00",
+   "end": "2026-12-16T23:59",
+   "announce": "2026-12-23",
+   "announceNote": "18:00ごろまで",
+   "buy": "12/26〜12/27 店頭で購入",
+   "url": "https://livepocket.jp/e/8i0lz",
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類が必要なことが多い）"
+   ],
+   "itemsNote": ""
+  },
+  {
+   "how": "web",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "id": "bigmagic-ikebukuro-nijisanji-2612",
+   "genre": "game",
+   "title": "BIGMAGIC池袋店 にじさんじカードゲーム スターターデッキ・COLORS IGNITION 購入権抽選",
+   "store": "BIGMAGIC池袋店（東京都）",
+   "area": [
+    "東京都"
+   ],
+   "items": [
+    [
+     "スターターデッキ（月ノ美兎／葛葉／笹木咲／加賀美ハヤト）",
+     "1,650円（いずれか1個）"
+    ],
+    [
+     "COLORS IGNITION 虹の幕開け",
+     "5,280円"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。",
+   "start": "2026-12-12T12:00",
+   "end": "2026-12-22T23:59",
+   "announce": "2026-12-23",
+   "buy": "店頭で購入（マイナンバーカードで本人確認）",
+   "condText": [
+    "LivePocket会員登録",
+    "購入時に店頭でマイナンバーカードを確認"
+   ],
+   "url": "https://livepocket.jp/e/ol89v",
+   "announceNote": ""
   }
  ]
 }
