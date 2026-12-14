@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kintetsu-yoshu-fukubukuro-2027-end@chusen.hibitool.com
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20270103T225900
+DTEND;TZID=Asia/Tokyo:20270103T235900
+SUMMARY:【抽選締切】近鉄百貨店 プレミアム洋酒福袋2027（響30年・山崎25年など）
+DESCRIPTION:応募ページ: https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html
+URL:https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintetsu-yoshu-fukubukuro-2027-ann@chusen.hibitool.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:【当選発表】近鉄百貨店 プレミアム洋酒福袋2027（響30年・山崎25年など）
+DESCRIPTION:以降、当選者にだけ電話で連絡 購入: ネットショップでクレジットカード決済→2027/1/31までにあべのハルカス近鉄本店で受け取り
+URL:https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:30",
+ "updated": "2026-12-14T20:58",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -832,6 +832,138 @@
    ],
    "url": "https://www.hama-sushi.co.jp/topics/2026/1209000884.html",
    "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "mitsukoshi-nihombashi-whisky3-2612",
+   "genre": "whisky",
+   "title": "日本橋三越本店 国産ウイスキー3本セット（山崎18年・響21年・白州12年）",
+   "store": "日本橋三越本店（ラ・カーヴ）",
+   "items": [
+    [
+     "山崎18年・響21年・白州12年 の3本セット",
+     "151,800円（税込）"
+    ]
+   ],
+   "itemsNote": "限定6セット。1人1セットまで。",
+   "how": "web",
+   "start": "2026-12-09T10:00",
+   "end": "2026-12-15T19:30",
+   "announce": "2026-12-28",
+   "announceNote": "正午ごろ",
+   "buy": "2027/1/3〜1/9 日本橋三越本店 本館地下1階で購入",
+   "cond": [
+    "card",
+    "app",
+    "pickup",
+    "age20"
+   ],
+   "condText": [
+    "エムアイカード会員のみ（エムアイカード ベーシックも可）。購入時に本人名義のカードを提示",
+    "応募の名義は三越伊勢丹アプリの登録名",
+    "店頭での応募は不可・受け取りは来店のみ"
+   ],
+   "url": "https://www.mistore.jp/store/nihombashi/shops/foods/liquor/shopnews_list/shopnews00041.html",
+   "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "saburomaru-sangokushi40-2612",
+   "genre": "whisky",
+   "title": "三郎丸蒸留所 「三國志」40周年 シングルカスク3本セット",
+   "store": "三郎丸蒸留所（若鶴酒造）",
+   "items": [
+    [
+     "「三國志」40th Anniversary×三郎丸蒸留所 Single Cask Japanese Whisky Collection（200ml×3・記念グラス付き）",
+     "33,000円（税込）"
+    ]
+   ],
+   "itemsNote": "600セット限定。1人1セットまで。発送は2027年4月中旬予定。",
+   "how": "web",
+   "start": "2026-12-12T17:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-22",
+   "announceNote": "",
+   "buy": "当選後に購入・2027年4月中旬に発送",
+   "cond": [
+    "age20"
+   ],
+   "condText": [
+    "応募は「三國志」40周年記念サイトの専用フォームから",
+    "コンサート会場とオンラインのどちらか一方で1人1回"
+   ],
+   "url": "https://www.wakatsuru.co.jp/saburomaru/information/sangokushi_40/",
+   "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "kintetsu-yoshu-fukubukuro-2027",
+   "genre": "whisky",
+   "title": "近鉄百貨店 プレミアム洋酒福袋2027（響30年・山崎25年など）",
+   "store": "近鉄百貨店（あべのハルカス近鉄本店）",
+   "items": [
+    [
+     "プレミアム洋酒8点セット福袋（響30年・響21年・山崎18年ほか）",
+     "809,600円"
+    ],
+    [
+     "プレミアム洋酒9点セット福袋（山崎25年・マッカラン30年ほか）",
+     "1,890,900円"
+    ]
+   ],
+   "itemsNote": "各3セット限定。",
+   "how": "app",
+   "start": "2026-11-25",
+   "end": "2027-01-03",
+   "announce": "2027-01-06",
+   "announceNote": "以降、当選者にだけ電話で連絡",
+   "buy": "ネットショップでクレジットカード決済→2027/1/31までにあべのハルカス近鉄本店で受け取り",
+   "cond": [
+    "app",
+    "member",
+    "pickup",
+    "age20"
+   ],
+   "condText": [
+    "近鉄百貨店アプリから応募",
+    "購入には近鉄百貨店ネットショップの会員登録が必要",
+    "クレジットカード払いのみ・申込後のキャンセル不可"
+   ],
+   "url": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
+   "src": "公式ページ",
+   "checked": "2026-12-14",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "edion-fukubukuro-2027",
+   "genre": "limited",
+   "title": "エディオン 2027年福袋（カメラ・スマートウォッチ・イヤホンなど）",
+   "store": "エディオンネットショップ",
+   "items": [
+    [
+     "2027年福袋（キヤノンのデジタル一眼レフ・Galaxy Watch・ANKERのイヤホンなど）",
+     "公式ページで確認"
+    ]
+   ],
+   "itemsNote": "福袋ごとに1人1回申し込みでき、各福袋1台まで。ネットショップ限定。",
+   "how": "web",
+   "start": "2026-12-04",
+   "end": "2026-12-14T23:59",
+   "announce": "2026-12-22",
+   "announceNote": "",
+   "buy": "12/22〜12/27 23:59 にネットショップで購入",
+   "cond": [
+    "member",
+    "card"
+   ],
+   "condText": [
+    "エディオンネットショップ会員（クレジット機能付きエディオンカード・あんしん保証・ID・アプリ会員のいずれか）"
+   ],
+   "url": "https://game.watch.impress.co.jp/docs/news/2162435.html",
+   "src": "報道（公式発表）",
    "checked": "2026-12-14",
    "added": "2026-12-14"
   }

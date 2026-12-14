@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:edion-fukubukuro-2027-end@chusen.hibitool.com
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20261214T225900
+DTEND;TZID=Asia/Tokyo:20261214T235900
+SUMMARY:【抽選締切】エディオン 2027年福袋（カメラ・スマートウォッチ・イヤホンなど）
+DESCRIPTION:応募ページ: https://game.watch.impress.co.jp/docs/news/2162435.html
+URL:https://game.watch.impress.co.jp/docs/news/2162435.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:edion-fukubukuro-2027-ann@chusen.hibitool.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:【当選発表】エディオン 2027年福袋（カメラ・スマートウォッチ・イヤホンなど）
+DESCRIPTION: 購入: 12/22〜12/27 23:59 にネットショップで購入
+URL:https://game.watch.impress.co.jp/docs/news/2162435.html
+END:VEVENT
+END:VCALENDAR
