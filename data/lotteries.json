@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:10",
+ "updated": "2026-12-16T05:30",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -264,7 +264,7 @@
    ],
    "url": "https://edion-cp.com/edionnet01031",
    "src": "公式ページ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "added": "2026-12-09",
    "area": [
     "全国"
@@ -905,7 +905,7 @@
    ],
    "url": "https://www.hama-sushi.co.jp/topics/2026/1209000884.html",
    "src": "公式ページ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "added": "2026-12-14",
    "area": [
     "全国"
@@ -976,7 +976,7 @@
    ],
    "url": "https://www.wakatsuru.co.jp/saburomaru/information/sangokushi_40/",
    "src": "公式ページ",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "added": "2026-12-14",
    "area": [
     "全国"
@@ -1519,6 +1519,36 @@
    "src": "公式ページ",
    "checked": "2026-12-14",
    "added": "2026-12-14"
+  },
+  {
+   "id": "pbandai-suzuri-gunpla-rg-2701",
+   "genre": "game",
+   "title": "プレミアムバンダイ 硯×GUNPLA RG 1/144 ガンダムVer.2.0 墨入四宝一式",
+   "store": "プレミアムバンダイ",
+   "area": [
+    "全国"
+   ],
+   "items": [
+    [
+     "硯×GUNPLA RG 1/144 RX-78-2 ガンダムVer.2.0 墨入四宝一式",
+     "14,300円（税込）"
+    ]
+   ],
+   "itemsNote": "発送は2027年2月予定。",
+   "how": "web",
+   "start": "2026-12-08T12:00",
+   "end": "2027-01-04T15:00",
+   "announce": "",
+   "announceNote": "2027年1月上旬を予定",
+   "buy": "",
+   "cond": [],
+   "condText": [
+    "応募条件・購入制限は商品ページで確認（報道では記載なし）"
+   ],
+   "url": "https://www.inside-games.jp/article/2026/12/08/192265.html",
+   "src": "報道（公式ページは読めず）。商品ページ: https://p-bandai.jp/item/item-1000262237/",
+   "checked": "2026-12-16",
+   "added": "2026-12-16"
   }
  ]
-}
+}
