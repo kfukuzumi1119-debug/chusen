@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:30",
+ "updated": "2026-12-17T05:25",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1063,7 +1063,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "added": "2026-12-14",
    "id": "tsutaya-tosu-30th-2612",
    "genre": "pokeca",
@@ -1131,7 +1131,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "added": "2026-12-14",
    "id": "keibunsha-fukuyamanishi-30th-2612",
    "genre": "pokeca",
@@ -1165,7 +1165,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "added": "2026-12-14",
    "id": "tsutaya-morimachi-30th-2701",
    "genre": "pokeca",
@@ -1379,7 +1379,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "added": "2026-12-14",
    "id": "bigmagic-ikebukuro-nijisanji-2612",
    "genre": "game",
@@ -1549,6 +1549,79 @@
    "src": "報道（公式ページは読めず）。商品ページ: https://p-bandai.jp/item/item-1000262237/",
    "checked": "2026-12-16",
    "added": "2026-12-16"
+  },
+  {
+   "id": "hobbystation-30th-resale-2612",
+   "genre": "pokeca",
+   "title": "ホビーステーション ポケカ 30th CELEBRATION（再販）抽選販売",
+   "store": "ホビーステーション（アークライト）",
+   "area": [
+    "全国"
+   ],
+   "areaNote": "当選した店舗の店頭のみで購入（郵送不可）。対象店舗はホビーステーション各店",
+   "items": [
+    [
+     "ポケモンカードゲームMEGA 拡張パック 30th CELEBRATION（再販）",
+     "7,200円"
+    ]
+   ],
+   "itemsNote": "当選者は2BOXまで。シュリンクを外しての販売。1人1店舗のみ応募可",
+   "how": "web",
+   "start": "2026-12-15T12:00",
+   "end": "2026-12-17T23:59",
+   "announce": "2026-12-24",
+   "announceNote": "予定",
+   "buy": "12/28〜2027/1/7 店頭で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録が必要",
+    "複数店舗に応募すると無効",
+    "本人確認書類はマイナンバーカードのみ。氏名がLivePocketアカウントと一致しないと購入不可"
+   ],
+   "url": "https://livepocket.jp/e/4b2ri",
+   "src": "公式ページ（LivePocket）",
+   "checked": "2026-12-17",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "torecaocean-hadoseeker-2612",
+   "genre": "pokeca",
+   "title": "トレカオーシャン（千葉）ポケカ ハドウシーカー 定価BOX 抽選販売",
+   "store": "トレカオーシャン",
+   "area": [
+    "千葉県"
+   ],
+   "items": [
+    [
+     "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX（30パック）",
+     "6,000円"
+    ]
+   ],
+   "itemsNote": "当選者は1BOX。店頭のみ（郵送不可）。シュリンクを剥がした状態で渡し",
+   "how": "web",
+   "start": "2026-12-15T15:45",
+   "end": "2026-12-19T23:59",
+   "announce": "2026-12-20",
+   "announceNote": "予定、当選者にLivePocketからメール",
+   "buy": "12/23〜12/27 トレカオーシャン店頭（平日14〜19時・土日12〜19時）",
+   "cond": [
+    "member",
+    "follow",
+    "pickup"
+   ],
+   "condText": [
+    "応募にはトレカオーシャン店頭で渡される応募用シリアルコードが必要",
+    "LivePocket会員登録が必要",
+    "公式X（@TorecaOcean）のフォローと抽選告知ポストのリポストが必須",
+    "購入時に顔写真付き本人確認書類を提示"
+   ],
+   "url": "https://livepocket.jp/e/b7mmi",
+   "src": "公式ページ（LivePocket）",
+   "checked": "2026-12-17",
+   "added": "2026-12-17"
   }
  ]
 }
