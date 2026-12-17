@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kiddyland-umeda-nijisanji-2612-end@chusen.hibitool.com
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Asia/Tokyo:20261220T225900
+DTEND;TZID=Asia/Tokyo:20261220T235900
+SUMMARY:【抽選締切】キデイランド大阪梅田店 にじさんじカードゲーム 購入券抽選
+DESCRIPTION:応募ページ: https://livepocket.jp/e/stymf
+URL:https://livepocket.jp/e/stymf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kiddyland-umeda-nijisanji-2612-ann@chusen.hibitool.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:【当選発表】キデイランド大阪梅田店 にじさんじカードゲーム 購入券抽選
+DESCRIPTION:〜12/23の間に当選者へ通知 購入: 12/26〜12/28 店頭（おもちゃコーナーレジ）で購入
+URL:https://livepocket.jp/e/stymf
+END:VEVENT
+END:VCALENDAR

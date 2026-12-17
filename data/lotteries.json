@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:20",
+ "updated": "2026-12-18T05:20",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1063,7 +1063,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "added": "2026-12-14",
    "id": "tsutaya-tosu-30th-2612",
    "genre": "pokeca",
@@ -1131,7 +1131,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "added": "2026-12-14",
    "id": "keibunsha-fukuyamanishi-30th-2612",
    "genre": "pokeca",
@@ -1165,7 +1165,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "added": "2026-12-14",
    "id": "tsutaya-morimachi-30th-2701",
    "genre": "pokeca",
@@ -1379,7 +1379,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "added": "2026-12-14",
    "id": "bigmagic-ikebukuro-nijisanji-2612",
    "genre": "game",
@@ -1620,7 +1620,7 @@
    ],
    "url": "https://livepocket.jp/e/b7mmi",
    "src": "公式ページ（LivePocket）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "added": "2026-12-17"
   },
   {
@@ -1658,7 +1658,7 @@
    ],
    "url": "https://livepocket.jp/e/klc-f",
    "src": "お店の応募ページ（LivePocket）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "added": "2026-12-18"
   },
   {
@@ -1694,7 +1694,175 @@
    ],
    "url": "https://livepocket.jp/e/l2cl3",
    "src": "お店の応募ページ（LivePocket）",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "kiddyland-harajuku-nijisanji-2612",
+   "genre": "game",
+   "title": "キデイランド原宿店 にじさんじカードゲーム 購入券抽選",
+   "store": "キデイランド原宿店（東京都）",
+   "items": [
+    [
+     "スターターデッキ（月ノ美兎／葛葉／笹木咲／加賀美ハヤト）",
+     "各1,650円（税込）"
+    ],
+    [
+     "COLORS IGNITION 虹の幕開け",
+     "1BOX 5,280円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。12/26新発売",
+   "how": "web",
+   "area": [
+    "東京都"
+   ],
+   "start": "2026-12-18T10:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-21",
+   "announceNote": "〜12/23の間に当選者へ通知",
+   "buy": "12/26〜12/28 店頭（3階レジ）で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（顔写真付きの身分証明書が必要・ご本人のみ）",
+    "購入整理券1枚につき各商品1点（ブースターパックは1BOXまで）",
+    "受付1人1回。引き換えは12/26〜12/28のみ"
+   ],
+   "url": "https://livepocket.jp/e/kiddylandharajuku2612",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "kiddyland-umeda-nijisanji-2612",
+   "genre": "game",
+   "title": "キデイランド大阪梅田店 にじさんじカードゲーム 購入券抽選",
+   "store": "キデイランド大阪梅田店（大阪府）",
+   "items": [
+    [
+     "スターターデッキ（月ノ美兎／葛葉／笹木咲／加賀美ハヤト）",
+     "各1,650円（税込）"
+    ],
+    [
+     "COLORS IGNITION 虹の幕開け",
+     "1BOX 5,280円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。12/26新発売",
+   "how": "web",
+   "area": [
+    "大阪府"
+   ],
+   "start": "2026-12-18T10:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-21",
+   "announceNote": "〜12/23の間に当選者へ通知",
+   "buy": "12/26〜12/28 店頭（おもちゃコーナーレジ）で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（顔写真付きの身分証明書が必要・ご本人のみ）",
+    "購入整理券1枚につき各商品1点（ブースターパックは1BOXまで）",
+    "受付1人1回。引き換えは12/26〜12/28のみ"
+   ],
+   "url": "https://livepocket.jp/e/stymf",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "kiddyland-harajuku-beyblade-2612",
+   "genre": "game",
+   "title": "キデイランド原宿店 ベイブレードX 12/26発売品 購入券抽選",
+   "store": "キデイランド原宿店（東京都）",
+   "items": [
+    [
+     "UX-22 バニッシュルシファーww",
+     "2,500円（税込）"
+    ],
+    [
+     "BX-55 ランダムブースターVol.12",
+     "1,600円（税込）"
+    ],
+    [
+     "CX-00 バハムートブリッツBK1-50Iメタルコート:ブラック",
+     "2,400円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。12/26新発売",
+   "how": "web",
+   "area": [
+    "東京都"
+   ],
+   "start": "2026-12-18T10:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-21",
+   "announceNote": "〜12/23の間に当選者へ通知",
+   "buy": "12/26〜12/28 店頭（3階レジ）で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（顔写真付きの身分証明書が必要・ご本人のみ）",
+    "購入整理券1枚につき1点まで",
+    "受付1人1回。引き換えは12/26〜12/28のみ"
+   ],
+   "url": "https://livepocket.jp/e/53i0w",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "kiddyland-umeda-beyblade-2612",
+   "genre": "game",
+   "title": "キデイランド大阪梅田店 ベイブレードX 12/26発売品 購入券抽選",
+   "store": "キデイランド大阪梅田店（大阪府）",
+   "items": [
+    [
+     "UX-22 バニッシュルシファーww",
+     "2,500円（税込）"
+    ],
+    [
+     "BX-55 ランダムブースターVol.12",
+     "1,600円（税込）"
+    ],
+    [
+     "CX-00 バハムートブリッツBK1-50Iメタルコート:ブラック",
+     "2,400円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。12/26新発売",
+   "how": "web",
+   "area": [
+    "大阪府"
+   ],
+   "start": "2026-12-18T10:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-21",
+   "announceNote": "〜12/23の間に当選者へ通知",
+   "buy": "12/26〜12/28 店頭（おもちゃコーナーレジ）で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（顔写真付きの身分証明書が必要・ご本人のみ）",
+    "購入整理券1枚につき1点まで",
+    "受付1人1回。引き換えは12/26〜12/28のみ"
+   ],
+   "url": "https://livepocket.jp/e/o4k-5",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
    "added": "2026-12-18"
   }
  ]
