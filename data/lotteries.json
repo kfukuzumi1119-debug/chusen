@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:30",
+ "updated": "2026-12-19T05:20",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1979,6 +1979,41 @@
    "url": "https://livepocket.jp/e/ze_n-",
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-18",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "pbandai-mg-libertyastray-redframe-2701",
+   "genre": "game",
+   "title": "プレミアムバンダイ MG ガンダムリバティアストレイ レッドフレーム",
+   "store": "プレミアムバンダイ",
+   "items": [
+    [
+     "MG 1/100 ガンダムリバティアストレイ レッドフレーム",
+     "8,250円"
+    ]
+   ],
+   "itemsNote": "1人1個まで。2027年1月発送分。送料別",
+   "how": "web",
+   "area": [
+    "全国"
+   ],
+   "areaNote": "",
+   "start": "2026-12-14T12:00",
+   "end": "2026-12-21T15:00",
+   "announce": "2026-12",
+   "announceNote": "下旬に当選発表",
+   "buy": "2027年1月発送",
+   "cond": [
+    "member"
+   ],
+   "condText": [
+    "プレミアムバンダイの会員登録",
+    "支払い方法はクレジットカード前払い・プレバンPay（応募時払い）・ペイディのいずれか",
+    "公式ページ: https://p-bandai.jp/item/item-1000261880/"
+   ],
+   "url": "https://hobby.watch.impress.co.jp/docs/news/2164431.html",
+   "src": "報道（公式発表）",
+   "checked": "2026-12-19",
    "added": "2026-12-19"
   }
  ]
