@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:20",
+ "updated": "2026-12-18T17:30",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1864,6 +1864,122 @@
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-18",
    "added": "2026-12-18"
+  },
+  {
+   "id": "tsutaya-moka-startdeck100-2612",
+   "genre": "pokeca",
+   "title": "TSUTAYA真岡店 ポケカ スタートデッキ100 バトルコレクション 抽選販売",
+   "store": "TSUTAYA真岡店（栃木県）",
+   "items": [
+    [
+     "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション",
+     "891円（税込）"
+    ]
+   ],
+   "itemsNote": "お1人様1個まで",
+   "how": "web",
+   "area": [
+    "栃木県"
+   ],
+   "start": "2026-12-18T08:00",
+   "end": "2026-12-20T22:00",
+   "announce": "2026-12-22",
+   "announceNote": "頃予定",
+   "buy": "12/24 開店〜12/28 閉店まで 店頭で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "シリアルコードの入力が必要",
+    "お1人様1回のみ応募可",
+    "当選後は店頭で購入"
+   ],
+   "url": "https://livepocket.jp/e/p8dcj",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "kiddyland-urawamisono-onepiece-2612",
+   "genre": "game",
+   "title": "キデイランド浦和美園店 ワンピースカード 拡張パック 購入券抽選",
+   "store": "キデイランド浦和美園店（埼玉県）",
+   "items": [
+    [
+     "拡張パック「世界最強の戦士」",
+     "1パック240円（税込）"
+    ],
+    [
+     "ブースターパック「OP18 神の支配」",
+     "1パック240円（税込）"
+    ],
+    [
+     "拡張パック「Heroines Edition vol.2」",
+     "1パック240円（税込）"
+    ]
+   ],
+   "itemsNote": "商品ごとに別の応募ページ。整理券1枚につき24パック（1BOX）まで",
+   "how": "web",
+   "area": [
+    "埼玉県"
+   ],
+   "start": "2026-12-18T10:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-24",
+   "announceNote": "18時〜23時頃までに、登録メールアドレスへ当選結果を送信（商品ごとに時刻が違う）",
+   "buy": "12/25〜12/27 店頭で購入（チケット有効期間）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録（本名・正しい生年月日で登録）",
+    "当選後は店頭で購入（氏名と生年月日が分かる身分証が必要・ご本人のみ。健康保険資格証は不可）",
+    "受付1人1回",
+    "応募ページ: https://livepocket.jp/e/gc8mb ／ https://livepocket.jp/e/x7olg ／ https://livepocket.jp/e/l3arh"
+   ],
+   "url": "https://livepocket.jp/e/gc8mb",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "gachagachanomori-osaka-miffy-2612",
+   "genre": "limited",
+   "title": "ガチャガチャの森 大阪 めじるしアクセサリー miffy Winter 抽選販売",
+   "store": "ガチャガチャの森／Pon！大阪内各店舗（大阪府）",
+   "items": [
+    [
+     "めじるしアクセサリー miffy Winter",
+     "公式ページで確認"
+    ]
+   ],
+   "itemsNote": "当選者は4個まで購入可。支払いは現金のみ",
+   "how": "web",
+   "area": [
+    "大阪府"
+   ],
+   "start": "2026-12-18T12:00",
+   "end": "2026-12-20T23:59",
+   "announce": "2026-12-21",
+   "announceNote": "中にLivePocket登録メールアドレスへ通知",
+   "buy": "12/26 店舗・チケットごとに指定された時間帯のみ（12:00〜19:00の間）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "当選後は店頭で購入（本人確認書類の提示が必要）",
+    "チケット1枚につき1回申込",
+    "販売時間に遅れると購入不可・お客様都合のキャンセル不可"
+   ],
+   "url": "https://livepocket.jp/e/ze_n-",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-18",
+   "added": "2026-12-19"
   }
  ]
 }
