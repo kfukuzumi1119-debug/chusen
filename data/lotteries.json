@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:30",
+ "updated": "2026-12-20T17:15",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1063,7 +1063,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "added": "2026-12-14",
    "id": "tsutaya-tosu-30th-2612",
    "genre": "pokeca",
@@ -1694,7 +1694,7 @@
    ],
    "url": "https://livepocket.jp/e/l2cl3",
    "src": "お店の応募ページ（LivePocket）",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "added": "2026-12-18"
   },
   {
@@ -1898,7 +1898,7 @@
    ],
    "url": "https://livepocket.jp/e/p8dcj",
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "added": "2026-12-19"
   },
   {
