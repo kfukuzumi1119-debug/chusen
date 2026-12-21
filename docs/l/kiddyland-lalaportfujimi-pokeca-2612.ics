@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hibitool//chusen//JA
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kiddyland-lalaportfujimi-pokeca-2612-end@chusen.hibitool.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Tokyo:20261221T225900
+DTEND;TZID=Asia/Tokyo:20261221T235900
+SUMMARY:【抽選締切】キデイランド ららぽーと富士見店 ポケモンカード ハドウシーカー・ニンジャスピナー ほか購入券（抽選）
+DESCRIPTION:応募ページ: https://livepocket.jp/e/kxfhe
+URL:https://livepocket.jp/e/kxfhe
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:抽選の締切が近づいています
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kiddyland-lalaportfujimi-pokeca-2612-ann@chusen.hibitool.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:【当選発表】キデイランド ららぽーと富士見店 ポケモンカード ハドウシーカー・ニンジャスピナー ほか購入券（抽選）
+DESCRIPTION:18時ごろまでに登録メールで連絡 購入: 12/26〜12/28（店頭・購入券の有効期間）
+URL:https://livepocket.jp/e/kxfhe
+END:VEVENT
+END:VCALENDAR
