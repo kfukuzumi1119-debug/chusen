@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:30",
+ "updated": "2026-12-22T05:30",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1379,7 +1379,7 @@
     "pickup"
    ],
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-18",
+   "checked": "2026-12-22",
    "added": "2026-12-14",
    "id": "bigmagic-ikebukuro-nijisanji-2612",
    "genre": "game",
@@ -2140,6 +2140,186 @@
    "src": "お店の応募ページ（LivePocket）",
    "checked": "2026-12-21",
    "added": "2026-12-22"
+  },
+  {
+   "how": "web",
+   "announceNote": "10:00以降、準備でき次第順次",
+   "itemsNote": "1パック360円。店頭で支払い",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-22",
+   "id": "tsutaya-mitsuyoshi-30th-2701",
+   "genre": "pokeca",
+   "title": "TSUTAYA光吉店（大分）ポケカ 30th CELEBRATION 新春初売り 抽選",
+   "store": "TSUTAYA光吉店（大分県大分市）",
+   "area": [
+    "大分県"
+   ],
+   "items": [
+    [
+     "MEGA 拡張パック 30th CELEBRATION 1BOX（20パック）",
+     "7,200円（税込）"
+    ]
+   ],
+   "start": "2026-12-16T10:00",
+   "end": "2026-12-22T22:59",
+   "announce": "2026-12-25",
+   "buy": "2027/1/1〜1/5 22:59 店頭で購入（取り置きは販売日から5日間）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "1人1回まで",
+    "購入時にVポイントカードが必須",
+    "当選者本人のみ購入可（代理不可）・顔写真付き本人確認書類を求められる場合あり"
+   ],
+   "url": "https://livepocket.jp/e/xa2l1"
+  },
+  {
+   "how": "web",
+   "announceNote": "予定",
+   "itemsNote": "代金は当選後に店頭で支払い",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-22",
+   "id": "tsutaya-himejihiromine-onepiece-op18-2612",
+   "genre": "game",
+   "title": "TSUTAYA姫路広峰店（兵庫）ワンピースカード 神の支配 1BOX 抽選",
+   "store": "TSUTAYA姫路広峰店（兵庫県）",
+   "area": [
+    "兵庫県"
+   ],
+   "items": [
+    [
+     "ワンピースカードゲーム 神の支配 1BOX",
+     "5,760円（税込）"
+    ]
+   ],
+   "start": "2026-12-21T08:04",
+   "end": "2026-12-22T22:59",
+   "announce": "2026-12-23",
+   "buy": "12/26 開店〜12/27 22:59 店頭で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "15歳以上、1人1回まで",
+    "購入時に顔写真付き本人確認書類が必要（申込名と一致）",
+    "代理購入・権利の譲渡不可"
+   ],
+   "url": "https://livepocket.jp/e/s_b_d"
+  },
+  {
+   "how": "web",
+   "announceNote": "〜12/30 18時頃までに登録メールで通知",
+   "itemsNote": "応募は無料",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-22",
+   "id": "kiddyland-kichijoji-30th-2612",
+   "genre": "pokeca",
+   "title": "キデイランド吉祥寺店 ポケカ 30th CELEBRATION（再販）購入券抽選",
+   "store": "キデイランド吉祥寺店（東京都）",
+   "area": [
+    "東京都"
+   ],
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION（1枚で20パック＝1BOXまで）",
+     "1パック360円（税込）"
+    ]
+   ],
+   "start": "2026-12-22T10:00",
+   "end": "2026-12-24T23:59",
+   "announce": "2026-12-25",
+   "buy": "2027/1/3〜1/5 店頭で購入（1/6以降は無効）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの新規会員登録（無料。本名と正しい生年月日）",
+    "1人1回、代理申込・名義入れ替えは無効",
+    "当選後は名前と生年月日が分かる身分証を持って本人が来店"
+   ],
+   "url": "https://livepocket.jp/e/h8sjx"
+  },
+  {
+   "how": "web",
+   "announceNote": "予定",
+   "itemsNote": "当選者1人2BOXまで。参加費0円",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-22",
+   "id": "yellowsubmarine-30th-2612b",
+   "genre": "pokeca",
+   "title": "イエローサブマリン ポケカ 30th CELEBRATION（12月再販）購入権抽選",
+   "store": "イエローサブマリン（ポケカ取扱店舗）",
+   "area": [
+    "全国"
+   ],
+   "areaNote": "購入はアンケートで選んだ店舗で。対象店舗はページに個別記載なし",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "start": "2026-12-20T09:00",
+   "end": "2026-12-23T20:05",
+   "announce": "2026-12-28",
+   "buy": "12/28〜12/31 閉店まで店頭で購入",
+   "cond": [
+    "member",
+    "history",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketアカウントとマイナンバーカードが必要（本人確認はマイナンバーカードのみ）",
+    "対象: 過去の30th購入権に落選した方（アンケートに「001」）／当選後未購入だった方／新規は12/20〜23発行の300円（税込）以上のレシートNo.を記入",
+    "1人1回、代理購入不可"
+   ],
+   "url": "https://livepocket.jp/e/5znwl"
+  },
+  {
+   "how": "web",
+   "announceNote": "19:00以降の予定",
+   "itemsNote": "応募は無料。支払いは原則現金のみ",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-22",
+   "id": "roman-kanazawa-colorsignition-2612",
+   "genre": "game",
+   "title": "浪漫遊 金沢本店（石川）にじさんじカードゲーム COLORS IGNITION 1BOX 抽選",
+   "store": "浪漫遊 金沢本店（石川県金沢市）",
+   "area": [
+    "石川県"
+   ],
+   "items": [
+    [
+     "COLORS IGNITION 虹の幕開け 1BOX（12パック）",
+     "5,280円（税込・予定）"
+    ]
+   ],
+   "start": "2026-12-17T10:00",
+   "end": "2026-12-22T23:59",
+   "announce": "2026-12-23",
+   "buy": "12/27 23:59まで店頭で購入",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocket会員登録",
+    "1人1BOXまで",
+    "購入時に顔写真付き身分証で本人確認",
+    "代理購入・譲渡不可"
+   ],
+   "url": "https://livepocket.jp/e/ulrhv"
   }
  ]
 }
