@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:30",
+ "updated": "2026-12-23T05:30",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -2534,6 +2534,39 @@
    "url": "https://livepocket.jp/e/op4eg",
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-22",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pbandai-hg-murasame-kai-2701",
+   "genre": "game",
+   "title": "プレミアムバンダイ HG 1/144 ムラサメ改（初期生産型）抽選販売",
+   "store": "プレミアムバンダイ",
+   "items": [
+    [
+     "HG 1/144 ムラサメ改（初期生産型）",
+     "2,970円（税込）"
+    ]
+   ],
+   "itemsNote": "1人1個まで（HOBBY Watch）。発送は2027年1月予定",
+   "how": "web",
+   "area": [
+    "全国"
+   ],
+   "start": "2026-12-21T12:00",
+   "end": "2026-12-25T15:00",
+   "announce": "",
+   "announceNote": "12月下旬",
+   "buy": "2027年1月発送予定",
+   "cond": [
+    "member"
+   ],
+   "condText": [
+    "プレミアムバンダイの会員登録",
+    "支払い方法：クレジットカード前払い・プレバンPay（応募時払い）・ペイディ"
+   ],
+   "url": "https://hobby.watch.impress.co.jp/docs/news/2166559.html",
+   "src": "報道（HOBBY Watch・公式発表）",
+   "checked": "2026-12-23",
    "added": "2026-12-23"
   }
  ]
