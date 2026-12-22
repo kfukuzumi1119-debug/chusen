@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:30",
+ "updated": "2026-12-22T17:30",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -2320,6 +2320,221 @@
     "代理購入・譲渡不可"
    ],
    "url": "https://livepocket.jp/e/ulrhv"
+  },
+  {
+   "id": "giraful-otaroad-30th-2612",
+   "genre": "pokeca",
+   "title": "GIRAFULLオタロード店 ポケカ 30th CELEBRATION（再入荷）抽選",
+   "store": "GIRAFULLオタロード店（大阪府）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。郵送なし",
+   "how": "web",
+   "area": [
+    "大阪府"
+   ],
+   "start": "2026-12-22T12:00",
+   "end": "2026-12-23T23:59",
+   "announce": "2026-12-25",
+   "announceNote": "までに通知（届かなければ落選）",
+   "buy": "12/27 営業開始〜12/29 営業終了まで店頭で購入（本人のみ）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの会員登録",
+    "1人1回（GIRAFULLの店舗ごとに1回まで）、代理購入不可",
+    "購入時に写真付き身分証明書で本人確認",
+    "期間内に来店しないと権利を失う。大阪市浪速区日本橋3-8-16 安田ビル2階"
+   ],
+   "url": "https://livepocket.jp/e/g7d93",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "giraful-namba-30th-2612",
+   "genre": "pokeca",
+   "title": "GIRAFULLなんば店 ポケカ 30th CELEBRATION（再入荷）抽選",
+   "store": "GIRAFULLなんば店（大阪府）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。郵送なし",
+   "how": "web",
+   "area": [
+    "大阪府"
+   ],
+   "start": "2026-12-22T12:00",
+   "end": "2026-12-23T23:59",
+   "announce": "2026-12-25",
+   "announceNote": "までに通知（届かなければ落選）",
+   "buy": "12/27 営業開始〜12/29 営業終了まで店頭で購入（本人のみ）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの会員登録",
+    "1人1回（GIRAFULLの店舗ごとに1回まで）、代理購入不可",
+    "購入時に写真付き身分証明書で本人確認",
+    "期間内に来店しないと権利を失う。大阪市中央区難波千日前13-13 難波KHビル"
+   ],
+   "url": "https://livepocket.jp/e/7fvqa",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "giraful-hiroshima-30th-2612",
+   "genre": "pokeca",
+   "title": "GIRAFULL広島店 ポケカ 30th CELEBRATION（再入荷）抽選",
+   "store": "GIRAFULL広島店（広島県）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。郵送なし",
+   "how": "web",
+   "area": [
+    "広島県"
+   ],
+   "start": "2026-12-22T12:00",
+   "end": "2026-12-23T23:59",
+   "announce": "2026-12-25",
+   "announceNote": "までに通知（届かなければ落選）",
+   "buy": "12/27 営業開始〜12/29 営業終了まで店頭で購入（本人のみ）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの会員登録",
+    "1人1回（GIRAFULLの店舗ごとに1回まで）、代理購入不可",
+    "購入時に写真付き身分証明書で本人確認",
+    "期間内に来店しないと権利を失う。広島市中区紙屋町1丁目4-7 ライラックⅡ2階"
+   ],
+   "url": "https://livepocket.jp/e/uzbc7",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "giraful-kyoto-30th-2612",
+   "genre": "pokeca",
+   "title": "GIRAFULL京都店 ポケカ 30th CELEBRATION（再入荷）抽選",
+   "store": "GIRAFULL京都店（京都府）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。郵送なし",
+   "how": "web",
+   "area": [
+    "京都府"
+   ],
+   "start": "2026-12-22T12:00",
+   "end": "2026-12-23T23:59",
+   "announce": "2026-12-25",
+   "announceNote": "までに通知（届かなければ落選）",
+   "buy": "12/27 営業開始〜12/29 営業終了まで店頭で購入（本人のみ）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの会員登録",
+    "1人1回（GIRAFULLの店舗ごとに1回まで）、代理購入不可",
+    "購入時に写真付き身分証明書で本人確認",
+    "期間内に来店しないと権利を失う。京都市下京区真苧屋町195 福井ビル2階"
+   ],
+   "url": "https://livepocket.jp/e/2c-n0",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "giraful-nagoya-osu-30th-2612",
+   "genre": "pokeca",
+   "title": "GIRAFULL名古屋大須店 ポケカ 30th CELEBRATION（再入荷）抽選",
+   "store": "GIRAFULL名古屋大須店（愛知県）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。郵送なし",
+   "how": "web",
+   "area": [
+    "愛知県"
+   ],
+   "start": "2026-12-22T12:00",
+   "end": "2026-12-23T23:59",
+   "announce": "2026-12-25",
+   "announceNote": "までに通知（届かなければ落選）",
+   "buy": "12/27 営業開始〜12/29 営業終了まで店頭で購入（本人のみ）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの会員登録",
+    "1人1回（GIRAFULLの店舗ごとに1回まで）、代理購入不可",
+    "購入時に写真付き身分証明書で本人確認",
+    "期間内に来店しないと権利を失う。名古屋市中区大須3丁目11-29"
+   ],
+   "url": "https://livepocket.jp/e/4lp_4",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "kiddyland-futakotamagawa-30th-2612",
+   "genre": "pokeca",
+   "title": "キデイランド二子玉川店 ポケカ 30th CELEBRATION（再販）購入券抽選",
+   "store": "キデイランド二子玉川店（東京都）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION（1枚で20パック＝1BOXまで）",
+     "1パック360円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料",
+   "how": "web",
+   "area": [
+    "東京都"
+   ],
+   "start": "2026-12-22T10:00",
+   "end": "2026-12-24T23:59",
+   "announce": "2026-12-30",
+   "announceNote": "18時頃までに登録メールで通知",
+   "buy": "2027/1/3〜1/5 店頭で購入（1/6以降は無効）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの新規会員登録（無料。本名と正しい生年月日）",
+    "申込は本人1回限り、代理申込・名義入れ替えは無効",
+    "当選後は顔写真付き身分証とQRコードを持って本人が来店"
+   ],
+   "url": "https://livepocket.jp/e/op4eg",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-22",
+   "added": "2026-12-23"
   }
  ]
 }
