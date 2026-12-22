@@ -152,8 +152,12 @@ def page(path, title, desc, body, root='', h1=None, crumbs=None, extra_head='', 
     bc = ''
     if crumbs:
         bc = '<nav class="crumbs">' + ' › '.join(f'<a href="{root}{u}">{H(n)}</a>' if u is not None else H(n) for n, u in crumbs) + '</nav>'
+    ld = list(ld or [])
+    if crumbs:   # 画面のパンくずと同じ内容を構造化データにも入れる（最後の項目はこのページ）
+        ld.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': canon if u is None else SITE + u.replace('./', '')} for i, (n, u) in enumerate(crumbs)]})
     lds = ''
-    for x in (ld or []):
+    for x in ld:
         lds += '<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>\n'
     return f'''<!doctype html>
 <html lang="ja">
@@ -184,7 +188,7 @@ def page(path, title, desc, body, root='', h1=None, crumbs=None, extra_head='', 
 </main>
 <footer class="foot"><div class="in">
   <p class="policy">抽選ノートは、<b>定価で買いたい人</b>のための抽選情報まとめです。各店の公式ページで確かめた抽選だけを載せ、転売相場や買取価格は扱いません。応募の前に必ず公式ページで最新の条件を確かめてください。</p>
-  <p><a href="{root}about/">抽選ノートについて</a>　<a href="{root}tsuchi/">通知の設定</a>　<a href="https://hibitool.com/contact.html">お問い合わせ</a>　<a href="https://hibitool.com/privacy.html">プライバシーポリシー</a>　<a href="https://hibitool.com/">ひびツール</a></p>
+  <p><a href="{root}about/">抽選ノートについて</a>　<a href="{root}tsuchi/">通知の設定</a>　<a href="https://hibitool.com/yomimono/">読み物</a>　<a href="https://hibitool.com/about.html">運営者情報</a>　<a href="https://hibitool.com/contact.html">お問い合わせ</a>　<a href="https://hibitool.com/privacy.html">プライバシーポリシー</a>　<a href="https://hibitool.com/">ひびツール</a></p>
 </div></footer>
 <script src="{root}app.js" defer></script>
 </body>
@@ -401,7 +405,10 @@ function pushReady() { return (pushGenres().length || pushWords().length) ? "" :
     write('CNAME', 'chusen.hibitool.com\n')
     write('.nojekyll', '')
     write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
-    sm = ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>\n' for u in urls)
+    # lastmod は実際に中身を変えた日：1件ずつのページは確認日、一覧はデータの更新日。決まった文章のページには付けない
+    mod = {f'l/{l["id"]}.html': l.get('checked') or l['added'] for l in L}
+    mod |= {u: upd.date().isoformat() for u in ['', *(f'{g}/' for g, *_ in GENRES)]}
+    sm = ''.join(f'  <url><loc>{SITE}{u}</loc>' + (f'<lastmod>{mod[u]}</lastmod>' if u in mod else '') + '</url>\n' for u in urls)
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + sm + '</urlset>\n')
     print('ok', len(L), 'lotteries,', len(urls), 'pages;', {g: counts[g] for g in counts})
 
