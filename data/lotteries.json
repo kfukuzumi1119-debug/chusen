@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:30",
+ "updated": "2026-12-23T17:10",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -674,7 +674,7 @@
    ],
    "url": "https://service.greenbeans.com/media/feature/whiskycp_2612/",
    "src": "公式ページ",
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "added": "2026-12-11",
    "area": [
     "東京都",
@@ -1017,7 +1017,7 @@
    ],
    "url": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
    "src": "公式ページ",
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "added": "2026-12-14",
    "area": [
     "大阪府"
@@ -2218,7 +2218,7 @@
    "announceNote": "〜12/30 18時頃までに登録メールで通知",
    "itemsNote": "応募は無料",
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "added": "2026-12-22",
    "id": "kiddyland-kichijoji-30th-2612",
    "genre": "pokeca",
