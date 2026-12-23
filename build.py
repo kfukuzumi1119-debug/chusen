@@ -163,7 +163,7 @@ def page(path, title, desc, body, root='', h1=None, crumbs=None, extra_head='', 
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-{ADS}<meta name="viewport" content="width=device-width, initial-scale=1">
+{ADS if path == '' else ''}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{H(title)}</title>
 <meta name="description" content="{H(desc)}">
 <link rel="canonical" href="{canon}">
