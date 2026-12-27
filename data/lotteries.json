@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:10",
+ "updated": "2026-12-28T05:20",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -674,7 +674,7 @@
    ],
    "url": "https://service.greenbeans.com/media/feature/whiskycp_2612/",
    "src": "公式ページ",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "added": "2026-12-11",
    "area": [
     "東京都",
@@ -1017,7 +1017,7 @@
    ],
    "url": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
    "src": "公式ページ",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "added": "2026-12-14",
    "area": [
     "大阪府"
@@ -2088,7 +2088,7 @@
    ],
    "url": "https://www.ogino.co.jp/post_pickup/%E3%82%B5%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2-2026%E5%86%AC",
    "src": "公式ページ",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "added": "2026-12-20"
   },
   {
@@ -2659,6 +2659,150 @@
    "src": "報道（公式ページは読めず）。商品ページ例: https://p-bandai.jp/item/item-1000261474/",
    "checked": "2026-12-26",
    "added": "2026-12-27"
+  },
+  {
+   "id": "kiddyland-futakotamagawa-hadoshiika-2612",
+   "genre": "pokeca",
+   "title": "キデイランド二子玉川店 ポケカ ハドウシーカー（再販）購入券抽選",
+   "store": "キデイランド二子玉川店（東京都）",
+   "items": [
+    [
+     "拡張パック ハドウシーカー（1枚で30パック＝1BOXまで）",
+     "1パック200円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。返品・交換不可",
+   "how": "web",
+   "area": [
+    "東京都"
+   ],
+   "start": "2026-12-28T10:00",
+   "end": "2026-12-30T23:59",
+   "announce": "2026-12-31",
+   "announceNote": "〜2027/1/6 18時頃までに登録メールで通知",
+   "buy": "2027/1/9〜1/11 店頭で購入（期間外は無効）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの無料会員登録（本名と正しい生年月日）",
+    "申込は本人1回限り、代理申込・名義入れ替えは無効",
+    "当選後は顔写真付き身分証とQRコードを持って本人が来店"
+   ],
+   "url": "https://livepocket.jp/e/k4n3z",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-28",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "kiddyland-fujimi-30th-2612b",
+   "genre": "pokeca",
+   "title": "キデイランド ららぽーと富士見店 ポケカ 30th CELEBRATION 購入券抽選（12/28締切）",
+   "store": "キデイランド ららぽーと富士見店（埼玉県）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION（1枚で20パック＝1BOXまで）",
+     "1パック360円（税込）"
+    ]
+   ],
+   "itemsNote": "応募は無料。返品・交換不可",
+   "how": "web",
+   "area": [
+    "埼玉県"
+   ],
+   "start": "2026-12-26T10:00",
+   "end": "2026-12-28T23:59",
+   "announce": "2026-12-31",
+   "announceNote": "18時頃までに登録メールで通知",
+   "buy": "2027/1/1〜1/4 店頭で購入（1/5以降は無効）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketの無料会員登録（本名と正しい生年月日）",
+    "申込は本人1回限り、代理申込・名義入れ替えは無効",
+    "当選後は身分証とQRコードを持って本人が来店"
+   ],
+   "url": "https://livepocket.jp/e/dh-gf",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-28",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "fullcomp-8stores-30th-2612",
+   "genre": "pokeca",
+   "title": "フルコンプ（関東8店舗）ポケカ 30th CELEBRATION 1BOX 購入権利（再販）",
+   "store": "フルコンプ（横浜・秋葉原・渋谷東口・川崎・本厚木・池袋・秋葉原ラジオ会館・千葉）",
+   "items": [
+    [
+     "拡張パック 30th CELEBRATION 1BOX",
+     "7,200円（税込）"
+    ]
+   ],
+   "itemsNote": "1店舗のみ応募。当選店舗の店頭で現金支払い（機器不具合時）",
+   "how": "web",
+   "area": [
+    "東京都",
+    "神奈川県",
+    "千葉県"
+   ],
+   "start": "2026-12-23",
+   "end": "2027-01-03T11:59",
+   "announce": "2027-01-06",
+   "announceNote": "〜1/8 LivePocketの通知メール",
+   "buy": "2027/1/14〜1/17 当選店舗で購入（閉店まで）",
+   "cond": [
+    "member",
+    "sms",
+    "pickup"
+   ],
+   "condText": [
+    "LivePocketアカウント（携帯番号認証あり）",
+    "ポケモンカードゲーム プレイヤーズクラブのプレイヤーID（10桁）",
+    "購入時はマイナンバーカード（実物）が必要。重複・複数店舗応募は無効"
+   ],
+   "url": "https://livepocket.jp/e/h_s-u",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-28",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "wellplayed-saidaiji-eevee-2612",
+   "genre": "pokeca",
+   "title": "ウェルプレイド西大寺モール店 30th プレミアムデッキセット エーフィ・ブラッキー 抽選",
+   "store": "ウェルプレイド天満屋ハピーズ西大寺モール店（岡山県）",
+   "items": [
+    [
+     "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー 1セット",
+     "6,200円（税込）"
+    ]
+   ],
+   "itemsNote": "店頭購入のみ・郵送なし",
+   "how": "web",
+   "area": [
+    "岡山県"
+   ],
+   "start": "2026-12-23T16:13",
+   "end": "2026-12-28T23:59",
+   "announce": "2026-12-31",
+   "announceNote": "",
+   "buy": "2027/1/1 9:30〜1/3 21:00 店頭で購入",
+   "cond": [
+    "member",
+    "follow",
+    "pickup"
+   ],
+   "condText": [
+    "店のポイントカード会員のみ（会員番号入力が必須）",
+    "店の公式Xのフォローが必要",
+    "LivePocketの会員登録。1人1回、購入時は身分証と会員証で本人確認"
+   ],
+   "url": "https://livepocket.jp/e/pjdqq",
+   "src": "LivePocket（店の公式応募ページ）",
+   "checked": "2026-12-28",
+   "added": "2026-12-28"
   }
  ]
 }
