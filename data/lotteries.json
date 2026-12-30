@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:10",
+ "updated": "2026-12-31T05:20",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -2918,6 +2918,39 @@
    "src": "LivePocket（店の公式応募ページ）",
    "checked": "2026-12-28",
    "added": "2026-12-29"
+  },
+  {
+   "id": "whiskymew-bluegiant-bowmore-2701",
+   "genre": "whisky",
+   "title": "WHISKY MEW BLUE GIANT SUPREMEラベル ボウモア2006 抽選販売",
+   "store": "WHISKY MEW",
+   "items": [
+    [
+     "『BLUE GIANT SUPREME』ラベル／ボウモア2006 700ml（20年・51.2％）",
+     "33,000円"
+    ]
+   ],
+   "itemsNote": "抽選販売218本（総本数278本）。1人2本まで申込可。返品不可",
+   "how": "web",
+   "area": [
+    "全国"
+   ],
+   "start": "2027-01-07T12:00",
+   "end": "2027-01-14T23:59",
+   "announce": "",
+   "announceNote": "",
+   "buy": "",
+   "cond": [
+    "age20"
+   ],
+   "condText": [
+    "20歳未満の飲酒は法律で禁止",
+    "転売目的の購入は禁止"
+   ],
+   "url": "https://whiskymew.jp/media/pr_0107/",
+   "src": "公式発表（PR TIMES）",
+   "checked": "2026-12-31",
+   "added": "2026-12-31"
   }
  ]
 }
