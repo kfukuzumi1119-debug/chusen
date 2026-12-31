@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:20",
+ "updated": "2026-12-31T17:10",
  "lotteries": [
   {
    "id": "aeonshop-whisky-2612",
@@ -1017,7 +1017,7 @@
    ],
    "url": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
    "src": "公式ページ",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "added": "2026-12-14",
    "area": [
     "大阪府"
@@ -1547,7 +1547,7 @@
    ],
    "url": "https://www.inside-games.jp/article/2026/12/08/192265.html",
    "src": "報道（公式ページは読めず）。商品ページ: https://p-bandai.jp/item/item-1000262237/",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "added": "2026-12-16"
   },
   {
@@ -2088,7 +2088,7 @@
    ],
    "url": "https://www.ogino.co.jp/post_pickup/%E3%82%B5%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2-2026%E5%86%AC",
    "src": "公式ページ",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "added": "2026-12-20"
   },
   {
@@ -2657,7 +2657,7 @@
    ],
    "url": "https://www.inside-games.jp/article/2026/12/18/192901.html",
    "src": "報道（公式ページは読めず）。商品ページ例: https://p-bandai.jp/item/item-1000261474/",
-   "checked": "2026-12-26",
+   "checked": "2026-12-31",
    "added": "2026-12-27"
   },
   {
@@ -2765,7 +2765,7 @@
    ],
    "url": "https://livepocket.jp/e/h_s-u",
    "src": "LivePocket（店の公式応募ページ）",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "added": "2026-12-28"
   },
   {
@@ -2951,6 +2951,42 @@
    "src": "公式発表（PR TIMES）",
    "checked": "2026-12-31",
    "added": "2026-12-31"
+  },
+  {
+   "id": "suruga-takatsuki-30th-2701",
+   "genre": "pokeca",
+   "title": "駿河屋高槻トレカ館 ポケカ 30th CELEBRATION 抽選販売",
+   "store": "駿河屋高槻トレカ館",
+   "items": [
+    [
+     "ポケモンカードゲームMEGA 拡張パック「30th CELEBRATION」1BOX",
+     "7,200円"
+    ]
+   ],
+   "itemsNote": "店頭受け取りのみ（発送なし）",
+   "how": "web",
+   "area": [
+    "大阪府"
+   ],
+   "start": "2026-12-28T15:30",
+   "end": "2027-01-03T23:59",
+   "announce": "2027-01-04",
+   "announceNote": "以降（具体的な日時は未定）",
+   "buy": "1/8 13:00〜1/11 18:59（店頭のみ）",
+   "cond": [
+    "member",
+    "pickup"
+   ],
+   "condText": [
+    "応募は無料。LivePocket会員登録が必要",
+    "1人1回まで",
+    "当選者本人が購入期間中に来店できる方のみ。代理購入・チケット譲渡不可",
+    "購入時に身分証明書で本人確認"
+   ],
+   "url": "https://livepocket.jp/e/2414u",
+   "src": "店の応募ページ（LivePocket）",
+   "checked": "2026-12-31",
+   "added": "2027-01-01"
   }
  ]
 }
