@@ -13,7 +13,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pbandai-megatre-figure-2701-end@chusen.hibitool.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Asia/Tokyo:20270104T220000
 DTEND;TZID=Asia/Tokyo:20270104T230000
 SUMMARY:【抽選締切】メガトレショップ プレミアムバンダイ支店 フィギュア15商品（ワンピース・ドラゴンボール・呪術廻戦）
